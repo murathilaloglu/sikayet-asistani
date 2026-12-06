@@ -1,0 +1,12 @@
+model,accuracy,f1
+Majority (hep 0),0.624,0.0
+Uzunluk > 24 kelime,0.848,0.763
+TF-IDF + Naive Bayes,0.901,0.849
+TF-IDF + Logistic Regression,0.936,0.913
+TF-IDF (1-2 gram) + LR,0.94,0.918
+TF-IDF + KNN (k=3),0.875,0.81
+TF-IDF + Karar ağacı (entropi),0.882,0.836
+Embedding (MiniLM) + KNN (k=11),0.922,0.889
+Embedding (MiniLM) + LR,0.932,0.908
+"Embedding (MiniLM, küçük harf) + KNN (k=11)",0.925,0.894
+"Embedding (MiniLM, küçük harf) + LR",0.935,0.911
