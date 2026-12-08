@@ -1,0 +1,1037 @@
+idx,tur,kategori,aciliyet,gerekce,duzeltildi
+0,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik içermediği için sorunsuz.",False
+1,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme olduğu için sorunsuz.,False
+2,sikayet,beden_boyut,3,"Ürün beklentiden farklı boyutta geldiği için iade edilmek isteniyor, bu nedenle sikayet.",False
+3,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğundan sorunsuz.,False
+4,sorunsuz,yok,0,Hiçbir olumsuzluk içermeyen olumlu bir yorum olduğu için sorunsuz.,False
+5,sikayet,beden_boyut,2,Sınır durum kuralı 2 gereği alaylı ve eleştirel bir ifade içerdiği için sikayet.,False
+6,sorunsuz,yok,0,Tamamen olumlu ve sorunsuz bir alışveriş deneyimi aktarıldığı için sorunsuz.,False
+7,sorunsuz,yok,0,Sorunsuz teslimat vurgulanan olumlu bir metin olduğundan sorunsuz.,False
+8,sikayet,odeme_fatura,5,"Para kaybı, hizmetin çalışmaması ve iade talebi bulunduğu için sikayet.",False
+9,sorunsuz,yok,0,Olumlu bir değerlendirme olduğu için sorunsuz.,False
+10,sorunsuz,yok,0,"Ürünün güzel ve kullanışlı olduğu belirtilmiş, sorunsuz.",False
+11,sikayet,odeme_fatura,5,Harcama limitinin izinsiz yükseltilmesi ve geri ödemenin yapılmaması nedeniyle sikayet.,False
+12,sorunsuz,yok,0,Ürünün beğenildiği ve sorunsuz ulaştığı belirtildiği için sorunsuz.,False
+13,karisik,beden_boyut,0,Boyut beklenenden farklı olsa da ürün çok beğenildiği ve kabul edildiği için karisik.,False
+14,sorunsuz,yok,0,Olumlu bir duruş övgüsü içerdiğinden sorunsuz.,False
+15,karisik,beden_boyut,0,Beklentiden büyük gelmesine rağmen 'ama olsundu' diyerek ürün kabul edildiği için karisik.,False
+16,sorunsuz,yok,0,Olumlu ve kaliteli olduğu belirtilen sorunsuz bir metin.,False
+17,sorunsuz,yok,0,Paketleme ve sağlamlık övüldüğü için sorunsuz.,False
+18,sikayet,beden_boyut,1,Ürünün küçük olması ve istenmeyen özellikte gelmesi eleştirildiği için sikayet.,False
+19,sikayet,eksik_yanlis_urun,3,Ürünün eksik gönderilmesi kusurunu içerdiğinden sikayet.,False
+20,sorunsuz,yok,0,Hiçbir sorun veya olumsuzluk içermeyen olumlu bir metin.,False
+21,sikayet,kargo_teslimat,3,Kargonun 9 gündür teslim edilmemesi nedeniyle yaşanan lojistik sorunu.,False
+22,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu bir değerlendirme.,False
+23,sorunsuz,yok,0,Ürünün sağlam ve beklentiyi karşıladığını belirten olumlu bir metin.,False
+24,sorunsuz,yok,0,Olumlu ve memnuniyet belirten sorunsuz bir değerlendirme.,False
+25,sorunsuz,yok,0,Olumlu ve kısa bir ürün değerlendirmesi.,False
+26,sorunsuz,yok,0,Ürünün beğenildiğini ifade eden olumlu bir yorum.,False
+27,sikayet,kalite,2,2 gün içinde takıların renklerinin solması nedeniyle kalite şikayeti.,False
+28,sorunsuz,yok,0,Tavsiye içeren olumlu bir metin.,False
+29,sorunsuz,yok,0,Ürünün mükemmel ve kaliteli olduğunu belirten olumlu yorum.,False
+30,sorunsuz,yok,0,Memnuniyet belirten sorunsuz bir değerlendirme.,False
+31,sorunsuz,yok,0,Ürünün ve kargonun iyi olduğunu belirten olumlu metin.,False
+32,sikayet,hizmet_ariza,3,Sebilin su çekmeme arızası ve servis ihtiyacı hakkında bilgi ve yardım talebi.,False
+33,sikayet,hizmet_ariza,3,Üst katın gider borusundan su damlama sorununun kalıcı olarak giderilmemesi.,False
+34,sorunsuz,yok,0,Ürünün güzel ve sağlam olduğunu belirten sorunsuz metin.,False
+35,sikayet,kargo_teslimat,3,Numara taşıma randevusunun yapılmaması ve teslimatın gecikmesi.,False
+36,karisik,kalite,0,Genel olarak beğenilse de ürünlerden birinin farklı gelmesi ve ciltte iz yapması eleştirisi.,False
+37,karisik,eksik_yanlis_urun,0,Takının tekli geldiği belirtilmiş ancak genel olarak çok sevildiği ifade edilmiş.,False
+38,sorunsuz,yok,0,Ürünün kaliteli olduğunu belirten olumlu bir değerlendirme.,False
+39,karisik,beden_boyut,0,Ürün beğenilmiş ancak boyutu büyük geldiği için somut bir eleştiri içeriyor.,False
+40,belirsiz,yok,0,"Metin argo ve anlamsız bir küfür içermektedir, kılavuza göre belirsiz kategorisindedir.",False
+41,sikayet,hizmet_ariza,4,Ürünün kaskosu olmasına rağmen günlerdir bilgi verilmemesi ve süreç tıkanması nedeniyle şikayet türündedir ve aciliyeti yüksektir.,False
+42,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+43,karisik,beden_boyut,0,Ürünün küçük olduğu belirtilmesine rağmen kabul edilerek kullanılabileceği söylenmiştir.,False
+44,sikayet,eksik_yanlis_urun,3,Yanlış ürün gönderilmesi ve iade süreciyle uğraştırılması nedeniyle açık bir şikayet konusudur.,False
+45,sorunsuz,yok,0,Üründen çok memnun kalındığını belirten sorunsuz bir değerlendirmedir.,False
+46,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metindir.,False
+47,karisik,beden_boyut,0,Boyutların küçük olduğu ve saçlar için uygun olmadığı somut bir eleştiri olarak belirtilmiştir.,False
+48,sikayet,kalite,2,Ürünün çok çabuk kırılması somut bir kalite sorunudur ve şikayet oluşturur.,False
+49,sorunsuz,yok,0,Olumlu ve teşekkür içeren sorunsuz bir ifadedir.,False
+50,sikayet,kargo_teslimat,3,Kargonun teslim edilmemesi ve kimseye ulaşılamaması lojistik ve kargo teslimat sorunu olarak şikayet konusudur.,False
+51,sikayet,kalite,2,Ürünün kalitesiz olduğu belirtilen olumsuz bir şikayet metnidir.,False
+52,sorunsuz,yok,0,Ürünün çok güzel olduğu ve tavsiye edildiği sorunsuz bir metindir.,False
+53,sorunsuz,yok,0,Olumlu ve beğenildiğini belirten sorunsuz bir değerlendirmedir.,False
+54,sorunsuz,yok,0,Olumlu ve güvenilir olduğunu belirten sorunsuz bir metindir.,False
+55,sorunsuz,yok,0,Gayet güzel ifadesiyle olumlu ve sorunsuz bir değerlendirmedir.,False
+56,sorunsuz,yok,0,Ürünün çok beğenildiğini ve vazgeçilmez olduğunu belirten sorunsuz bir ifadedir.,False
+57,sorunsuz,yok,0,Deri kalitesinin güzel olduğu ve tavsiye edildiği olumlu bir metindir.,False
+58,sorunsuz,yok,0,Fiyatına göre çok iyi olduğunu belirten olumlu bir değerlendirmedir.,False
+59,sorunsuz,yok,0,Çantanın çok güzel olduğunu ve tavsiye edildiğini belirten sorunsuz bir ifadedir.,False
+60,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+61,sikayet,kalite,2,İroni ve olumsuz eleştiri barındırdığı için şikayet türündedir.,False
+62,karisik,kargo_teslimat,0,Ürünün kutusuz gelmesi ve kargo sorunu nedeniyle somut eleştiri içeren karışık bir metindir.,False
+63,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+64,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+65,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+66,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+67,sorunsuz,yok,0,Henüz yaşanmamış bir sorun için endişe ifade ettiği için sorunsuzdur.,False
+68,sikayet,odeme_fatura,5,İzinsiz para çekilmesi ve hukuki yollara başvuru tehdidi nedeniyle para kaybı içeren yüksek aciliyetli bir şikayettir.,False
+69,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+70,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+71,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+72,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+73,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+74,sikayet,odeme_fatura,5,Kredi kartı aidatı kesilmesi ve Tüketici Hakem Heyeti'ne başvuru tehdidi içerdiği için para kaybı ile ilgili şikayettir.,False
+75,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+76,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+77,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+78,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+79,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+80,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+81,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+82,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+83,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+84,sikayet,kalite,2,Bazı renklerin kullanışsız olduğu belirtilerek kalite eleştirisi yapılmıştır.,False
+85,sikayet,hizmet_ariza,3,Otobüste şoförün sigara içmesi ve personelin tavrı nedeniyle hizmet arızası şikayeti bulunmaktadır.,False
+86,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+87,sikayet,hizmet_ariza,3,İnternetin çekmemesi ve hizmetin aksaması nedeniyle şikayet bildirilmiştir.,False
+88,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+89,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+90,sikayet,urun_hasari,5,Ürünün ciddi sağlık sorunlarına ve yan etkilere yol açtığı belirtilmiştir.,False
+91,sikayet,odeme_fatura,3,Ayıplı ürünün iade ve değişim sürecinde yaşanan problemler ve KDV kesintisi nedeniyle şikayet edilmiştir.,False
+92,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak küçük olduğu eleştirisi yapılmıştır.,False
+93,sikayet,hizmet_ariza,3,Uçak biletinde yaşanan yedek yolcu sorunu ve iade kesintisi nedeniyle şikayet edilmiştir.,False
+94,sikayet,odeme_fatura,5,Ödenen faturanın sistemde ödenmemiş görünmesi ve elektrik kesintisi riski nedeniyle acil şikayet bildirilmiştir.,False
+95,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+96,sikayet,hizmet_ariza,3,Hizmet kalitesi ve eksik hizmet nedeniyle şikayet ve iptal talebi iletilmiştir.,False
+97,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+98,sikayet,kalite,2,Ürünün çok ağır olduğu yönünde kalite/yapı eleştirisi yapılmıştır.,False
+99,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+100,belirsiz,yok,0,Metin anlamlı içerik barındırmadığı için belirsiz olarak etiketlendi.,False
+101,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+102,sikayet,kargo_teslimat,3,Kargonun ulaşmaması nedeniyle yaşanan bir lojistik şikayeti içerir.,False
+103,sikayet,beden_boyut,1,Ürünün küçük olması ve tutmama sorunu ile ilgili şikayet barındırır.,False
+104,sorunsuz,yok,0,"Kılavuzdaki kural 7 gereği kendiliğinden geçen geçici iplik kokusu bilgi niteliğindedir, genel olarak ürün beğenilmiştir.",False
+105,sikayet,kalite,2,Kılavuzdaki kural 8 gereği zayıf övgü kabul sayılmaz ve çabuk kararma kusuru ile şikayet oluşturur.,False
+106,sorunsuz,yok,0,Ürün hakkında olumlu ve sorunsuz bir değerlendirmedir.,False
+107,sorunsuz,yok,0,Olumlu ve memnuniyet belirten sorunsuz bir metindir.,False
+108,sikayet,hizmet_ariza,3,Siparişin 10 gündür hazırlanıyor görünmesi ve hediye internetin verilmemesiyle ilgili hizmet/süreç şikayetidir.,False
+109,sorunsuz,yok,0,Üründen memnuniyeti belirten sorunsuz bir metindir.,False
+110,karisik,beden_boyut,0,Yorumcu ürünü model olarak beğenmiş ancak bol gelmesi somut bir eleştiri oluşturduğu için karışıktır.,False
+111,sikayet,kalite,2,Hemen kararma yaptığı için ürün kalitesine yönelik net bir şikayettir.,False
+112,sikayet,odeme_fatura,5,Paranın ortadan kaybolması ve fonun alınamaması para kaybı riski içerdiği için yüksek aciliyetli ödeme/finans şikayetidir.,False
+113,sorunsuz,yok,0,Üründen duyulan memnuniyeti belirten sorunsuz bir metindir.,False
+114,sikayet,dolandiricilik_guvenlik,5,Kişisel bilgilerin internet üzerinden paylaşılması nedeniyle güvenlik ve dolandırıcılık endişesi barındırır.,False
+115,sikayet,urun_hasari,3,Ürünün hasarlı gelmesi nedeniyle yaşanan urun_hasari şikayetidir.,False
+116,sorunsuz,yok,0,Olumlu deneyim ve hızlı kargo övgüsü içeren sorunsuz bir metindir.,False
+117,sorunsuz,yok,0,Olumlu ve memnuniyet içeren sorunsuz bir metindir.,False
+118,sikayet,kargo_teslimat,3,Kargonun 10 gündür ulaştırılmaması nedeniyle kargo ve teslimat şikayetidir.,False
+119,sorunsuz,yok,0,Ürünün güzel olduğunu belirten sorunsuz bir metindir.,False
+120,sorunsuz,yok,0,Hiçbir sorun ya da eleştiri içermeyen olumlu bir metin olduğundan sorunsuz türündedir.,False
+121,sorunsuz,yok,0,"Ürünün kalitesinden övgüyle bahsedilmiş, olumsuzluk içermediğinden sorunsuzdur.",False
+122,sorunsuz,yok,0,"Fiyat performans açısından ürün övülmüş, sorun bulunmamaktadır.",False
+123,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirme olduğundan sorunsuzdur.,False
+124,sorunsuz,yok,0,"Ürünün görseldeki gibi ve harika olduğu belirtilmiş, sorunsuz kategorisindedir.",False
+125,sorunsuz,yok,0,"Ürün beğenilmiş ve fiyatı övülmüştür, olumsuzluk yoktur.",False
+126,sorunsuz,yok,0,Ürün ve kargo hızı olumlu değerlendirilmiştir.,False
+127,sorunsuz,yok,0,Memnuniyet içeren olumlu bir ifadedir.,False
+128,sorunsuz,yok,0,Ürünün sağlam ve göründüğü gibi olduğu belirtilmiştir.,False
+129,sorunsuz,yok,0,"Ürün genel olarak çok beğenilmiş, kalite ve kullanım memnuniyeti belirtilmiştir.",False
+130,sorunsuz,yok,0,"Kalite ve sağlamlık vurgulanmış, olumsuzluk içermemektedir.",False
+131,sorunsuz,yok,0,Kargo ve ürün özellikleri tamamen olumlu değerlendirilmiştir.,False
+132,sorunsuz,yok,0,Paketleme ve kargo sorunsuz şekilde övülmüştür.,False
+133,sorunsuz,yok,0,Teşekkür ve memnuniyet içeren sorunsuz bir metindir.,False
+134,karisik,kalite,0,Ürün fiyata göre kabul edilmiş ve ev için ideal bulunduğu için karisik kategorisindedir.,False
+135,sorunsuz,yok,0,"Kesin bir memnuniyet ve tavsiye bildirmektedir, sorunsuz.",False
+136,karisik,kalite,0,Beyaz renk hariç beğenildiği belirtilerek somut bir eleştiri yapıldığı için karisiktir.,False
+137,sorunsuz,yok,0,Tamamen olumlu ve yüksek memnuniyet içeren ifadedir.,False
+138,sikayet,odeme_fatura,5,Paranın çekilememesi ve transfer sorunları nedeniyle para kaybı riski barındıran acil bir şikayettir.,False
+139,sikayet,urun_hasari,3,Ürünün plastiklerinin çıkması ve pedin sökülmesi gibi kalite ve ürün hasarı sorunları bildirilmiştir.,False
+140,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin olduğu için sorunsuz.,False
+141,sikayet,hizmet_ariza,4,Findeks puanının yanlış görünmesi ve kurumun düzeltmemesi nedeniyle şikayet.,False
+142,sikayet,eksik_yanlis_urun,3,İstenilen model yerine başka ürün gönderilmesi nedeniyle eksik/yanlış ürün şikayeti.,False
+143,sorunsuz,yok,0,"Üründen tamamen memnun olunmuş, olumlu bir değerlendirme.",False
+144,sorunsuz,yok,0,Ürün beğenildiği ve tekrar alındığı için olumlu ve sorunsuz.,False
+145,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirme.,False
+146,sikayet,hizmet_ariza,4,Üyelik hatası yaşanması ve müşteri hizmetlerine ulaşılamaması nedeniyle şikayet.,False
+147,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu değerlendirme.,False
+148,sorunsuz,yok,0,Olumlu bir deneyim ve memnuniyet içerdiği için sorunsuz.,False
+149,karisik,beden_boyut,0,Ürün genel olarak çok beğenilmiş ancak bilgisayar sığmaması somut bir eleştiri olduğundan karisik.,False
+150,sikayet,urun_hasari,3,Ürünün kopuk gelmesi ve kalitesiz olması nedeniyle ciddi bir ürün hasarı şikayeti.,False
+151,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesi.,False
+152,sikayet,odeme_fatura,5,Faiz hesaplamalarındaki usulsüzlük ve eksik yansıtma nedeniyle finansal şikayet.,False
+153,sikayet,beden_boyut,2,Ölçülerin aynı olmaması nedeniyle beden/boyut kategorisinde şikayet.,False
+154,sikayet,urun_hasari,3,Kulaklığın sürekli kapanması ve arızalı olması nedeniyle ürün hasarı şikayeti.,False
+155,sorunsuz,yok,0,Memnuniyet belirten sorunsuz bir değerlendirme.,False
+156,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme.,False
+157,karisik,kalite,0,Genel olarak beğenilmiş ancak eğik olması somut bir kusur olduğu için karisik.,False
+158,sorunsuz,yok,0,Üründen memnun kalındığını belirten olumlu değerlendirme.,False
+159,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesi.,False
+160,karisik,beden_boyut,0,Yorumcu ürünü beğendiğini belirtmiş ancak 'fazla genişler' diyerek somut bir eleştiri getirmiştir.,False
+161,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metindir.,False
+162,sikayet,odeme_fatura,3,Para iadesi gerçekleşmemiş olup finansal bir süreçte sorun yaşanmaktadır.,False
+163,sikayet,odeme_fatura,5,Kredi kartı aidatı kesilmiş olup iade edilmemesi durumunda yasal yollara başvurulacağı belirtilmektedir.,False
+164,sikayet,kalite,2,Ürünün kalitesiz olduğu ve renklerinin benzemediği yönünde şikayet içermektedir.,False
+165,sorunsuz,yok,0,Ürünün fiyatı uygun bulunduğu ve harika olduğu belirtilen sorunsuz bir metindir.,False
+166,sorunsuz,yok,0,"Ürün beğenilmiş ve uygun fiyata alındığı ifade edilmiştir, sorun içermez.",False
+167,sikayet,urun_hasari,3,"Telefon arızaları, ekran donması ve IMEI süresi gibi çoklu ve ciddi sorunlar anlatılmaktadır.",False
+168,sorunsuz,yok,0,Ürünün çok güzel ve kullanışlı olduğu belirtilen sorunsuz bir değerlendirmedir.,False
+169,sikayet,hizmet_ariza,3,Dağıtım personelinin hatalı bilgilendirmesi ve hizmetin aksamasıyla ilgili şikayettir.,False
+170,sikayet,hizmet_ariza,3,Kampanya hakkı ve hediye üyeliğin tanımlanmaması ile ilgili şikayet içermektedir.,False
+171,sorunsuz,yok,0,Ürünün güzel olduğu ve tavsiye edildiği belirtilen olumlu bir metindir.,False
+172,sikayet,kalite,2,Ürünün çok dandik olduğu belirtilerek kalite eleştirisi yapılmıştır.,False
+173,sikayet,urun_hasari,3,"Cihazın sürekli donduğu, kurulum hatası verdiği ve arızalı olduğu belirtilmektedir.",False
+174,karisik,beden_boyut,0,"Ürün genel olarak çok beğenilmiş, fiyat performans olduğu söylenmiş ancak lastiklerin biraz küçük olduğu belirtilmiştir.",False
+175,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet ifade eden bir ifadedir.,False
+176,sikayet,hizmet_ariza,5,Servis bakımında yağ eklenmemesi nedeniyle motora zarar verebilecek büyük bir hata yapıldığı anlatılmaktadır.,False
+177,sikayet,dolandiricilik_guvenlik,5,Kişisel bilgilerin paylaşılması nedeniyle güvenlik ve hukuki işlem endişesi/tehdidi içermektedir.,False
+178,sikayet,eksik_yanlis_urun,3,Yanlış ürün gönderilmesi ve süreçin çözülememesi ile ilgili ciddi bir mağduriyet anlatılmaktadır.,False
+179,sikayet,eksik_yanlis_urun,3,Sipariş edilen 4 üründen sadece birinin ve onun da yanlış geldiği belirtilmektedir.,False
+180,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metin olduğundan sorunsuz olarak etiketlenmiştir.,False
+181,sorunsuz,yok,0,Üründen övgüyle bahsedildiği ve sorun içermediği için sorunsuzdur.,False
+182,sorunsuz,yok,0,"Paketlemenin güzel olduğu belirtilmiş, olumlu ve sorunsuz bir metindir.",False
+183,sorunsuz,yok,0,Olumlu bir değerlendirme içerdiği için sorunsuzdur.,False
+184,sorunsuz,yok,0,Ürünün beğenildiği ve memnuniyet ifade edildiği için sorunsuzdur.,False
+185,sorunsuz,yok,0,"Üründen memnun kalınmış ve stoklandığı belirtilmiş, sorunsuz bir metindir.",False
+186,sikayet,odeme_fatura,5,"Kredi ve borç tutarlarında uyuşmazlık yaşandığı, finansal bir sorun olduğu için şikayettir.",False
+187,sorunsuz,yok,0,Ürünün çok beğenildiği ifade edilmiş olup sorun içermemektedir.,False
+188,sikayet,urun_hasari,3,İlk kullanımda lekeler oluştuğu ve muhatap bulunamadığı için urun hasari kategorisinde şikayettir.,False
+189,sorunsuz,yok,0,Ürün övülmüş olup herhangi bir olumsuzluk barındırmamaktadır.,False
+190,sorunsuz,yok,0,Kısa ve olumlu bir değerlendirme olduğundan sorunsuzdur.,False
+191,sorunsuz,yok,0,Boyutuna dair küçük bilgi verilmiş ancak genel olarak beğenildiği için sorunsuzdur.,False
+192,sorunsuz,yok,0,Kargo ve ürün kalitesinden övgüyle bahsedilen sorunsuz bir metindir.,False
+193,sorunsuz,yok,0,Olumlu ve beğenildiğini belirten sorunsuz bir ifadedir.,False
+194,sikayet,hizmet_ariza,4,Yanlış bilgilendirme ve manipülasyonla abonelik yapıldığına dair hizmet/süreç şikayetidir.,False
+195,karisik,beden_boyut,0,Ürünün kullanımına dair somut bir kusur/uyarı eleştirisi içerdiği için karışıktır.,False
+196,sorunsuz,yok,0,"Paketlemeden memnuniyet duyulduğu belirtilmiş, sorunsuzdur.",False
+197,sorunsuz,yok,0,Hızlı teslimat ve ürün için teşekkür edilen sorunsuz bir metindir.,False
+198,sikayet,kargo_teslimat,3,Kargoda ürünün kırılması ve süreçten ötürü mağduriyet yaşandığı için kargo teslimat şikayetidir.,False
+199,sorunsuz,yok,0,"Ürünün sağlam geldiği ve beğenildiği belirtilmiş, sorunsuzdur.",False
+200,karisik,kalite,0,"Ütüde zorlanma geçici bir kullanım zorluğu olup genel memnuniyet gözetildiğinde ürün kabul edilmiştir, bu nedenle karisik.",False
+201,sikayet,hizmet_ariza,4,"Servis sürecinin uzaması ve muhatap bulunamaması nedeniyle hizmet aksaması yaşanmıştır, bu yüzden sikayet.",False
+202,sorunsuz,yok,0,"Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir, bu nedenle sorunsuz.",False
+203,sikayet,kargo_teslimat,5,"Mağazanın kapanması ve ürünlerin teslim edilmemesi nedeniyle ciddi bir mağduriyet söz konusudur, sikayet.",False
+204,sorunsuz,yok,0,"Ürün hakkında tamamen olumlu ifadeler yer almaktadır, bu nedenle sorunsuz.",False
+205,sorunsuz,yok,0,Ürün hakkında olumlu ve sorunsuz bir değerlendirmedir.,False
+206,sikayet,urun_hasari,3,"Ürünün koptuğu belirtilerek olumsuz eleştiri yapılmıştır, bu nedenle sikayet.",False
+207,sorunsuz,yok,0,"Kargo sürecinin hızlı ve sorunsuz tamamlandığı belirtilmiştir, sorunsuz.",False
+208,sikayet,hizmet_ariza,3,"Otobüs sefer saatlerine uyulmaması nedeniyle toplu taşıma hizmetinde aksama yaşanmaktadır, sikayet.",False
+209,sorunsuz,yok,0,"Ürünün görsellerle aynı olduğu ve kargonun hızlı geldiği belirtilmiş, sorunsuz.",False
+210,sikayet,urun_hasari,3,"Yorum görünmesi için beş yıldız verilmiş ancak ürünün köpük gibi geldiği belirtilerek ürün hasarı/kalitesizliği vurgulanmıştır, sikayet.",False
+211,sorunsuz,yok,0,"Ürün kalitesi ve kargolamadan memnuniyet ifade edilmiştir, sorunsuz.",False
+212,sorunsuz,yok,0,"Ürünün güzel ve hafif olduğu belirtilmiştir, sorunsuz.",False
+213,sikayet,beden_boyut,3,Bedenin uymaması ve paketlemenin kötü olması nedeniyle iade talebi içeren sikayet.,False
+214,sorunsuz,yok,0,"Ürünün fiyatı ve şıklığı övülmüştür, sorunsuz.",False
+215,sikayet,odeme_fatura,5,Kredi ödeme sorunları ve yasal olmayan avukatlık süreçleri nedeniyle finansal ve yasal risk barındıran sikayet.,False
+216,sorunsuz,yok,0,"Ürünün kalitesi ve boyutu övülerek tavsiye edilmiştir, sorunsuz.",False
+217,sorunsuz,yok,0,"Ürünün kalitesinden ve kargo hızından duyulan memnuniyet ifade edilmiştir, sorunsuz.",False
+218,sorunsuz,yok,0,"Fiyata göre kalitenin yeterli olduğu savunulmuştur, sorunsuz.",False
+219,sorunsuz,yok,0,"Ürünün tarz durduğu belirtilmiş olup olumlu bir değerlendirmedir, sorunsuz.",False
+220,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin olduğu için sorunsuz.,False
+221,sorunsuz,yok,0,Ürün hakkında tamamen olumlu görüşler ve tavsiyeler içerdiği için sorunsuz.,False
+222,karisik,beden_boyut,0,Yorumcu ürünü genel olarak beğenmiş ve küçük boyu sorun etmediğini belirtmiş olduğu için karisik.,False
+223,sikayet,kargo_teslimat,4,Ürünün teslim edilmemesi ve kargo süreciyle ilgili ciddi mağduriyet ve şikayet barındırdığı için sikayet.,False
+224,sorunsuz,yok,0,Paketlemeden duyulan memnuniyeti belirten olumlu bir metin olduğu için sorunsuz.,False
+225,sikayet,urun_hasari,3,Sıvı ürünün akması ve iade/müşteri hizmetleri sürecindeki sorunlar nedeniyle sikayet.,False
+226,sikayet,kalite,2,Ürünün çok kötü durumda geldiğini ve tavsiye edilmediğini belirten olumsuz bir şikayet metni.,False
+227,sikayet,beden_boyut,1,Ürünün çok küçük olduğu ve işe yaramadığı eleştirisi yapıldığı için sikayet.,False
+228,sorunsuz,yok,0,Ürünü beğenen olumlu bir değerlendirme olduğu için sorunsuz.,False
+229,sorunsuz,yok,0,Üründen duyulan memnuniyeti ifade eden olumlu bir metin olduğu için sorunsuz.,False
+230,sorunsuz,yok,0,Görselle aynı geldiğini belirten olumlu bir metin olduğu için sorunsuz.,False
+231,sorunsuz,yok,0,Ürünün beğenildiğini ve amaç uygun kullanıldığını belirten sorunsuz metin.,False
+232,sorunsuz,yok,0,Arkadaşının hediyeyi beğendiğini aktaran olumlu bir değerlendirme.,False
+233,sorunsuz,yok,0,Ürünün tam istenen gibi geldiğini belirten sorunsuz bir değerlendirme.,False
+234,sorunsuz,yok,0,Ürünün kullanışlı ve sağlam olduğunu belirten olumlu bir metin.,False
+235,sorunsuz,yok,0,Yüksek memnuniyet belirten olumlu bir yorum olduğu için sorunsuz.,False
+236,sorunsuz,yok,0,Kalitesinin çok iyi olduğunu ve beklentiyi karşıladığını belirten sorunsuz metin.,False
+237,sorunsuz,yok,0,Ürünün harika olduğunu belirten olumlu bir görüş.,False
+238,sikayet,kargo_teslimat,3,Kargonun teslim edilmeyip iade sürecine sokulması ve hizmet kalitesizliği nedeniyle sikayet.,False
+239,karisik,kalite,0,Ürün genel olarak güzel bulunmuş ancak kalın bileklere tavsiye edilmeyerek somut bir eleştiri yapıldığı için karisik.,False
+240,sikayet,diger,3,Ürün beklentiyi karşılamadığı ve iade talebi olduğu için sikayet türündedir.,False
+241,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metindir.,False
+242,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+243,sikayet,kalite,2,Gelen ürünün renksel uyumsuzluğu konusunda somut bir şikayet bulunmaktadır.,False
+244,sikayet,odeme_fatura,3,Para iadesinin yapılmadığına dair finansal bir şikayettir.,False
+245,sikayet,kalite,2,Ürünün kalitesiz olduğu ve kusurlu ulaştığı belirtilmiştir.,False
+246,sorunsuz,yok,0,Sorun içermeyen olumlu bir ifadedir.,False
+247,karisik,urun_hasari,0,Ürün genel olarak beğenilmiş ancak defo ve büyük gelme gibi somut eleştiriler barındırmaktadır.,False
+248,sikayet,beden_boyut,1,Ürünün boyutuyla ilgili somut bir sorun bildirilmiştir.,False
+249,sikayet,hizmet_ariza,5,Hizmet ve eğitim süreciyle ilgili ciddi mağduriyet ve güvenlik/sağlık riski içeren bir şikayettir.,False
+250,sorunsuz,yok,0,Zayıf övgü niteliğinde olsa da açık bir kusur belirtilmediğinden sorunsuz kabul edilir.,False
+251,sorunsuz,yok,0,Gelecekteki olası solma endişesi henüz yaşanmamış bir sorun olduğu için sorunsuz sayılır.,False
+252,sorunsuz,yok,0,Ürün kalitesinden övgüyle bahsedilen sorunsuz bir metindir.,False
+253,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+254,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+255,sorunsuz,yok,0,Olumlu bir hediye geri bildirimidir.,False
+256,sikayet,hizmet_ariza,4,İnternet arızasının giderilememesi ve süreçteki aksaklıklar nedeniyle hizmet arızası şikayetidir.,False
+257,sorunsuz,yok,0,Üründen memnuniyet ifade eden sorunsuz bir metindir.,False
+258,sikayet,hizmet_ariza,3,Maç biletlerinin iletilmemesi ve para iadesi talebiyle ilgili acil bir şikayettir.,False
+259,karisik,kalite,0,Yıkama sonrası sararma sorunu yaşandığı için somut bir kalite eleştirisi barındıran karışık bir yorumdur.,False
+260,karisik,kalite,0,Yorumcu ürünü kabul ediyor ancak somut bir eleştiri (kalite) barındırdığı için karisik kategorisindedir.,False
+261,sikayet,kalite,1,Ürünün özelliğine yönelik küçük bir kusur belirtilmiş olup ürün kullanılabilir durumdadır.,False
+262,sikayet,odeme_fatura,5,"Müşteri kart aidatı, haksız borçlandırma ve çözümsüzlük nedeniyle para kaybı yaşamıştır.",False
+263,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metindir.,False
+264,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir değerlendirmedir.,False
+265,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metindir.,False
+266,karisik,kalite,0,Yorumcu kızı için ürünü beğenmiş ancak rengi konusunda ufak bir eleştiri getirdiği için karisiktir.,False
+267,sikayet,hizmet_ariza,4,Banka işlemlerinin yapılamaması ve bakiye sorunları nedeniyle mağduriyet ve acil çözüm talebi vardır.,False
+268,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+269,sorunsuz,yok,0,Olumlu bir deneyim paylaşımıdır.,False
+270,sikayet,hizmet_ariza,3,Kampanya hakkı verilmemesi ve müşteri hizmetlerinin çözüm üretmemesi nedeniyle şikayet konusudur.,False
+271,sorunsuz,yok,0,"Olumsuz kelime içermeyen, 'fena değil' ifadesiyle sorunsuz kategorisindedir.",False
+272,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet içeren bir metindir.,False
+273,sikayet,odeme_fatura,5,Kredi kartından bilgisi dışında para çekilmesi ve iade edilmemesi nedeniyle para kaybı söz konusudur.,False
+274,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+275,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+276,sikayet,odeme_fatura,5,İzinsiz ücret çekilmesi ve iade edilmemesi nedeniyle doğrudan para kaybı ve mağduriyet vardır.,False
+277,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir metindir.,False
+278,sikayet,hizmet_ariza,3,"Otobüs seferinin güzergah değiştirmesi, mağduriyet yaşanması ve hizmet kusurları nedeniyle şikayettir.",False
+279,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+280,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin olduğundan sorunsuz türündedir.,False
+281,sorunsuz,yok,0,Ürün ve paketleme tamamen beğenilmiş olup hiçbir olumsuzluk barındırmadığından sorunsuz türündedir.,False
+282,sikayet,hizmet_ariza,5,Müşteri mağduriyetinden ve yasal yollara başvurulacağından bahsedildiği için ağırlıklı olarak olumsuz ve sikayet türündedir.,False
+283,sorunsuz,yok,0,"Ürünün harika ve naif olduğu belirtilmiş, herhangi bir sorun içermediğinden sorunsuzdur.",False
+284,sorunsuz,yok,0,"Ürünün beğenildiği ve paketlemenin özenli olduğu ifade edilmiş, sorunsuzdur.",False
+285,sorunsuz,yok,0,"Tokaların kaliteli olduğu ve uygun fiyata alındığı belirtilmiş, sorunsuz bir değerlendirmedir.",False
+286,sorunsuz,yok,0,"Ürünün güzel ve fiyat performans ürünü olduğu vurgulanmış, sorunsuzdur.",False
+287,sorunsuz,yok,0,Olumlu ve kısa bir beğeni ifadesi olduğundan sorunsuzdur.,False
+288,sikayet,hizmet_ariza,5,Yedek parça bulunamaması nedeniyle hukuki süreç başlatılacağı belirtildiği için sikayet türündedir.,False
+289,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu bir metindir.,False
+290,sikayet,odeme_fatura,5,Servis tarafından haksız yere ücret talep edilmesinden şikayet edildiği için sikayet türündedir.,False
+291,karisik,beden_boyut,0,Ürün çok beğenilmiş ancak küçük geldiği belirtilerek somut bir beden eleştirisi yapıldığı için karisiktir.,False
+292,sorunsuz,yok,0,"Kargonun hızlı olduğu söylenerek memnuniyet belirtilmiştir, sorunsuzdur.",False
+293,sorunsuz,yok,0,Ürünün çok beğenildiği ve teşekkür edildiği olumlu bir metindir.,False
+294,sorunsuz,yok,0,Ürünlerin çok beğenildiğini ifade eden olumlu bir değerlendirmedir.,False
+295,sorunsuz,yok,0,"Ürünlerin tatlı olduğu ve beğenildiği belirtilmiş, sorunsuz bir metindir.",False
+296,sorunsuz,yok,0,"Ürünlerin sağlam geldiği ve beğenildiği ifade edilmiştir, sorunsuzdur.",False
+297,karisik,kalite,0,Ürünün orta kalite olduğu belirtilmekle birlikte kullanışlı bulunduğu için karisik türündedir.,False
+298,sorunsuz,yok,0,Çantanın çok beğenildiği ve teşekkür edildiği olumlu bir metindir.,False
+299,sorunsuz,yok,0,"Ürünün kulakta güzel durduğu ve beğenildiği belirtilmiştir, sorunsuzdur.",False
+300,sikayet,urun_hasari,3,Ürünün kalitesinde bozulma olduğu için şikayet türündedir ve ürün hasarı kategorisindedir.,False
+301,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermediği için sorunsuz türündedir.,False
+302,sikayet,kalite,5,Araçta gizli kusur ve boya çıkması nedeniyle mağduriyet yaşandığı için şikayet türündedir.,False
+303,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz türündedir.,False
+304,sorunsuz,yok,0,Ürün için tamamen övgü ve beğeni içerdiği için sorunsuz türündedir.,False
+305,sikayet,eksik_yanlis_urun,5,"Sahte ürün gönderilmesi, yalan söylenmesi ve para kaybı yaşanması nedeniyle şikayet türündedir.",False
+306,sorunsuz,yok,0,Olumlu bir deneyim aktarıldığı için sorunsuz türündedir.,False
+307,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir yorum olduğu için sorunsuz türündedir.,False
+308,sikayet,urun_hasari,3,Bozuk ürün gelmesi ve para iadesinin yapılmaması nedeniyle şikayet türündedir.,False
+309,sikayet,dolandiricilik_guvenlik,5,Şüpheli arama ve dolandırıcılık şüphesi barındırdığı için şikayet türündedir.,False
+310,sikayet,kalite,2,Ürünün küçük olması ve görselle uyuşmaması eleştirildiği için şikayet türündedir.,False
+311,sorunsuz,yok,0,Ürün hakkında olumlu görüş belirtildiği için sorunsuz türündedir.,False
+312,karisik,kalite,0,Genel olarak beğenilmesine rağmen kullanım detayına dair küçük bir eleştiri içerdiği için karisiktir.,False
+313,sikayet,kalite,3,Ayakkabının kısa sürede açılması ve inceleme talebinin reddedilmesi nedeniyle şikayet türündedir.,False
+314,sorunsuz,yok,0,Kargo ve ürün kalitesinden memnuniyet duyulduğu için sorunsuz türündedir.,False
+315,sorunsuz,yok,0,Tamamen olumlu ve tavsiye niteliğinde olduğu için sorunsuz türündedir.,False
+316,sorunsuz,yok,0,Hızlı teslimat için olumlu bir geri bildirim olduğundan sorunsuz türündedir.,False
+317,sikayet,hizmet_ariza,3,Taahhüt süresi konusunda yaşanan yanlış anlaşılma ve mağduriyet nedeniyle şikayet türündedir.,False
+318,sorunsuz,yok,0,Üründen tam memnuniyet ifade edildiği için sorunsuz türündedir.,False
+319,sorunsuz,yok,0,Paketleme ve ürün memnuniyeti belirtildiği için sorunsuz türündedir.,False
+320,sorunsuz,yok,0,Hiçbir sorun veya olumsuzluk içermeyen olumlu bir ürün yorumudur.,False
+321,sikayet,kargo_teslimat,5,Kargonun gecikmesi ve kaybolma şüphesiyle yasal yollara başvurulacağı belirtilen ağır bir şikayettir.,False
+322,sorunsuz,yok,0,Ürünün çok beğenildiğini belirten olumlu ve sorunsuz bir yorumdur.,False
+323,sorunsuz,yok,0,Ürünün beğenildiği ve memnuniyet ifade edilen sorunsuz bir metindir.,False
+324,sikayet,odeme_fatura,5,İzinsiz ücret kesilmesi ve hizmetin çalışmaması nedeniyle para iadesi talep edilen bir şikayettir.,False
+325,sikayet,musteri_hizmetleri,2,Müşteri hizmetlerinin tavrı ve kargonun çok geç gelmesiyle ilgili bir şikayettir.,False
+326,sorunsuz,yok,0,Ürünün kalitesinden ve paketlemeden duyulan memnuniyeti belirten sorunsuz bir metindir.,False
+327,sikayet,kargo_teslimat,3,Kargonun çok uzun süredir hazırlanma aşamasında olmasıyla ilgili bir şikayettir.,False
+328,sikayet,odeme_fatura,5,Onaysız faturaya ücret yansıtılması ve sorunun çözülmemesi nedeniyle para kaybı içeren bir şikayettir.,False
+329,sorunsuz,yok,0,Ürünün kullanışlı ve güzel olduğunu belirten olumlu bir metindir.,False
+330,sikayet,eksik_yanlis_urun,3,Sipariş edilen ürünler yerine yanlış tip ürün gönderilmesiyle ilgili bir şikayettir.,False
+331,sikayet,hizmet_ariza,4,Klimanın arızalı ses çıkarması ve servisin ilgilenmemesi nedeniyle yaşanan büyük bir mağduriyettir.,False
+332,sorunsuz,yok,0,Ürünün süper olduğunu belirten sorunsuz bir övgüdür.,False
+333,sorunsuz,yok,0,Ürünün sağlam ulaştığını ve beğenildiğini belirten sorunsuz bir metindir.,False
+334,sikayet,beden_boyut,2,Ürünlerin boyutlarında ciddi uyumsuzluk olduğunu belirten bir bedensel kusur şikayetidir.,False
+335,sorunsuz,yok,0,Ürünün beğenildiğini ifade eden sorunsuz bir metindir.,False
+336,sorunsuz,yok,0,Ürünün güzel geldiğini ve beğenildiğini belirten sorunsuz bir metindir.,False
+337,karisik,kalite,0,Ürünün tam olarak kaliteli olmamasına rağmen fiyatına göre kabul edildiği karışık bir durumdur.,False
+338,sorunsuz,yok,0,Ürünün tam istenildiği gibi geldiğini belirten sorunsuz bir metindir.,False
+339,sorunsuz,yok,0,Beden tercihinin doğru sonuç verdiğini belirten sorunsuz bir kullanıcı yorumudur.,False
+340,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+341,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+342,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+343,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+344,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+345,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+346,sikayet,dolandiricilik_guvenlik,5,Kimlik bilgilerinin izinsiz kullanılması ve dolandırıcılık şüphesi içeriyor.,False
+347,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+348,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+349,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+350,karisik,beden_boyut,0,Ürün beğenilmiş ancak beden/boyut konusunda somut bir eleştiri var.,False
+351,sikayet,musteri_hizmetleri,4,Müşteri hizmetlerinin yardımcı olmaması ve hesap bakiyesinin aktarılmaması sorunu.,False
+352,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+353,sikayet,hizmet_ariza,3,Garanti servisinin ürünü haksız yere garanti dışı bırakması ve iade sorunu.,False
+354,sikayet,kargo_teslimat,3,Kargonun adrese getirilmeden iade süreci başlatılması şikayeti.,False
+355,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+356,sikayet,urun_hasari,5,Şurubun bozuk/köpürerek çıkması ve sağlık açısından risk içermesi.,False
+357,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+358,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+359,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+360,sikayet,hizmet_ariza,4,"Hizmet kesintisi ve faturalandırma sorunları içeren, ağırlıklı olarak olumsuz bir şikayet metnidir.",False
+361,sorunsuz,yok,0,Ürüne yönelik olumlu ve memnuniyet belirten bir ifadedir.,False
+362,sorunsuz,yok,0,Ürünün çok güzel olduğunu belirten olumlu bir metindir.,False
+363,sorunsuz,yok,0,Ürünün sağlam ve güzel geldiğini belirten olumlu bir metindir.,False
+364,sorunsuz,yok,0,Ürünü çok beğendiğini belirten olumlu bir metindir.,False
+365,sorunsuz,yok,0,Paketlemenin ve ürünün çok güzel ve kullanışlı olduğunu belirten olumlu bir metindir.,False
+366,sikayet,kalite,2,Ürünün malzemesinin dandik ve yamuk durduğunu belirten olumsuz bir şikayettir.,False
+367,sikayet,kalite,3,Renginin beklenen gibi çıkmadığı ve iade sürecinde yaşanan sorunu belirten bir şikayettir.,False
+368,belirsiz,yok,0,Anlamlı içerik barındırmayan kesik bir ifadedir.,False
+369,sorunsuz,yok,0,Teşekkür ve memnuniyet içeren olumlu bir metindir.,False
+370,sikayet,hizmet_ariza,5,Klimanın arızalanması ve servis sürecindeki çözümsüzlüğü belirten ciddi bir şikayettir.,False
+371,sorunsuz,yok,0,Ürünün kalitesinden ve ölçüsünden memnun kalındığını belirten olumlu bir metindir.,False
+372,sorunsuz,yok,0,Kaliteli ve uygun fiyatlı olduğunu belirten olumlu bir metindir.,False
+373,karisik,beden_boyut,0,Ürünün beklenenden küçük olduğu belirtilmesine rağmen iş gördüğü ve beğenildiği için karışık türdedir.,False
+374,sorunsuz,yok,0,Ürünlerin çok güzel olduğunu belirten olumlu bir metindir.,False
+375,sorunsuz,yok,0,Ürünün harika olduğunu belirten olumlu bir ifadedir.,False
+376,sorunsuz,yok,0,Ürünün süper olduğunu belirten olumlu bir metindir.,False
+377,sorunsuz,yok,0,Kaliteli ve paketlemesinin iyi olduğunu belirten olumlu bir metindir.,False
+378,sorunsuz,yok,0,Fiyatını hak ettiğini belirten olumlu bir metindir.,False
+379,sikayet,kargo_teslimat,3,Kargonun teslim edilmemesi ve müşteri hizmetleri tutumu nedeniyle yaşanan mağduriyeti belirten şikayettir.,False
+380,sorunsuz,yok,0,Metin tamamen olumlu ve memnuniyet içerdiği için sorunsuz türündedir.,False
+381,karisik,kargo_teslimat,0,Ürün beğenilmiş ancak kargo süreci nedeniyle somut bir eleştiri barındırdığı için karisiktir.,False
+382,sorunsuz,yok,0,Metin tamamen olumlu ve memnuniyet içerdiği için sorunsuz türündedir.,False
+383,sorunsuz,yok,0,Metin tamamen olumlu ve tavsiye niteliğinde olduğu için sorunsuz türündedir.,False
+384,sorunsuz,yok,0,Metin tamamen olumlu ve teşekkür içerdiği için sorunsuz türündedir.,False
+385,sorunsuz,yok,0,Metin tamamen olumlu ve memnuniyet içerdiği için sorunsuz türündedir.,False
+386,sorunsuz,yok,0,Metin tamamen olumlu olduğu için sorunsuz türündedir.,False
+387,sorunsuz,yok,0,Metin tamamen olumlu olduğu için sorunsuz türündedir.,False
+388,sikayet,kalite,5,"Ürünün bozulması, garantiye sahip çıkılmaması ve yasal yollara başvurulacak olması nedeniyle sikayet türündedir.",False
+389,karisik,kalite,0,Ürün genel olarak beğenilmiş ancak narin kullanımı kabul edildiği için karisiktir.,False
+390,sikayet,kargo_teslimat,2,Kargo firmasından zamanında ve doğru hizmet alınamadığı için sikayet türündedir.,False
+391,sikayet,kargo_teslimat,3,Kargonun teslim edilmediği halde teslim edildi gösterilmesi nedeniyle sikayet türündedir.,False
+392,sorunsuz,yok,0,Metin tamamen olumlu ve tavsiye niteliğinde olduğu için sorunsuz türündedir.,False
+393,sorunsuz,yok,0,Metin tamamen olumlu ve memnuniyet içerdiği için sorunsuz türündedir.,False
+394,sorunsuz,yok,0,Metin tamamen olumlu ve teşekkür içerdiği için sorunsuz türündedir.,False
+395,sikayet,kalite,2,Ürünün beklendiği gibi gelmemesi ve pişmanlık belirtilmesi nedeniyle sikayet türündedir.,False
+396,sikayet,hizmet_ariza,3,Otel hizmetlerindeki çok yönlü ciddi aksaklıklar ve memnuniyetsizlikler nedeniyle sikayet türündedir.,False
+397,karisik,beden_boyut,0,Ürün küçük bulunmuş ancak fiyatına göre kabul edildiği için karisiktir.,False
+398,sorunsuz,yok,0,Metin tamamen olumlu ve hediye memnuniyeti içerdiği için sorunsuz türündedir.,False
+399,sorunsuz,yok,0,Metin tamamen olumlu ve teşekkür içerdiği için sorunsuz türündedir.,False
+400,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+401,sorunsuz,yok,0,"Hiçbir sorun içermeyen, tamamen memnuniyet belirten bir metin.",False
+402,karisik,kalite,0,Krem rengin beğenilmemesi somut bir eleştiri içerdiği için karışıktır.,False
+403,sorunsuz,yok,0,"Olumlu ve memnuniyet içeren bir üründür, sorunsuz.",False
+404,sorunsuz,yok,0,"Ürünün sağlamlığından övgüyle bahsedilmektedir, sorunsuz.",False
+405,sorunsuz,yok,0,"Ürün beğenilmiş ve tekrar sipariş verilmiştir, olumlu.",False
+406,sorunsuz,yok,0,"Ürünün beğenildiği ve fiyat performans ürünü olduğu belirtilmiştir, sorunsuz.",False
+407,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+408,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet içeren bir metindir.,False
+409,sikayet,odeme_fatura,5,Kullanıcının kazandığı bahsin ödenmemesi ve bakiyeye el konulması nedeniyle odeme_fatura kategorisinde şikayettir.,False
+410,sorunsuz,yok,0,Sorunsuz ve olumlu bir alışveriş deneyimi aktarılmıştır.,False
+411,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak küçük olduğu belirtilerek ufak bir eleştiri getirilmiştir.,False
+412,sikayet,odeme_fatura,4,Sınav görev ücretinin ödenmemesi üzerine yapılmış bir şikayettir.,False
+413,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+414,sorunsuz,yok,0,Ürünün istenilen boyutta ve genişlikte olduğu belirtilerek olumlu görüş bildirilmiştir.,False
+415,sorunsuz,yok,0,"Ürünün beğenildiği ifade edilmiştir, sorunsuz.",False
+416,sikayet,musteri_hizmetleri,4,Satıcı tarafından tehdit edildiğini belirten ciddi bir müşteri ilişkileri/güvenlik şikayetidir.,False
+417,sorunsuz,yok,0,Kısa ve olumlu bir değerlendirmedir.,False
+418,sorunsuz,yok,0,Memnuniyet belirten sorunsuz bir metindir.,False
+419,sorunsuz,yok,0,"Ürünün kullanışlı ve iyi olduğu belirtilmiştir, sorunsuz.",False
+420,sikayet,kalite,2,Üründe ağır ve rahatsız edici bir koku olduğu belirtildiği için şikayet türündedir ve ürün hasarı/kalite kategorisindedir.,False
+421,sikayet,odeme_fatura,5,Para iadesi yapılmadığı ve ürün bedelinin iadesinde sorun yaşandığı için şikayet türündedir ve odeme_fatura kategorisindedir.,False
+422,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+423,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+424,sikayet,eksik_yanlis_urun,3,Yanlış ürün gönderildiği açıkça belirtildiği için şikayet türündedir.,False
+425,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+426,karisik,beden_boyut,0,Yorumcu boyutu küçük bulmuş ancak ürünü sağlam bulup kabul ettiği için karisik türündedir.,False
+427,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+428,sikayet,dolandiricilik_guvenlik,5,İzinsiz finansal hesap mesajı ve dolandırıcılık/güvenlik şüphesi içerdiği için şikayet türündedir.,False
+429,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+430,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+431,karisik,beden_boyut,0,Beklenenden küçük olduğu belirtilmiş ancak yine de kullanılacağı söylendiği için karisik türündedir.,False
+432,sikayet,odeme_fatura,5,İzinsiz yıllık çekim yapılması ve ücret iadesi yapılmaması nedeniyle şikayet türündedir.,False
+433,sikayet,dolandiricilik_guvenlik,5,İzinsiz finansal hesap mesajı ve dolandırıcılık/güvenlik şüphesi içerdiği için şikayet türündedir.,False
+434,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir metindir.,False
+435,sikayet,odeme_fatura,5,Yatırılan paranın hesaba geçmemesi ve ortada olmaması nedeniyle para kaybı içeren bir şikayettir.,False
+436,sorunsuz,yok,0,Önceki tedirginliklerin yersiz çıktığı ve sürecin olumlu tamamlandığı belirtildiği için sorunsuzdur.,False
+437,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir metindir.,False
+438,sikayet,musteri_hizmetleri,3,Hesap silme talebine geri dönüş yapılmaması ve hizmetten memnun kalınmaması nedeniyle şikayet türündedir.,False
+439,sikayet,kargo_teslimat,3,Kargo teslim edildi görünmesine rağmen ürünün gelmediği belirtildiği için şikayet türündedir.,False
+440,sorunsuz,yok,0,"Hiçbir sorun veya eleştiri içermediği, tamamen olumlu olduğu için sorunsuz.",False
+441,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+442,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+443,sikayet,odeme_fatura,5,Para iadesi yapılmadığına dair somut bir finansal şikayet içerdiği için sikayet.,False
+444,karisik,kalite,0,Ürünü genel olarak beğenmesine rağmen yıkandıktan sonra çekmesi somut bir eleştiri olduğu için karisik.,False
+445,sikayet,odeme_fatura,5,Eksik ürün ve ücret iadesinin yapılmaması gibi ciddi mağduriyetler barındırdığı için sikayet.,False
+446,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+447,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+448,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+449,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+450,sikayet,beden_boyut,2,Ürünün beklentisini karşılamadığı ve alınmaması yönünde uyarı içerdiği için sikayet.,False
+451,sikayet,odeme_fatura,5,Ücret iadesinin yapılmaması ve müşteri hizmetlerine ulaşılamaması nedeniyle sikayet.,False
+452,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+453,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+454,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+455,karisik,beden_boyut,0,Genel olarak güzel bulunmuş ancak çok küçük olduğu yönünde somut eleştiri içerdiği için karisik.,False
+456,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz.,False
+457,sikayet,kargo_teslimat,3,Kargonun teslim edilmemesi ve sürecin çözülememesi nedeniyle sikayet.,False
+458,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak beklenen boyuttan küçük gelmesi eleştirisiyle birlikte karisik.,False
+459,karisik,beden_boyut,0,Boyutunun küçük olması eleştirilmesine rağmen genel olarak beğenildiği için karisik.,False
+460,sorunsuz,yok,0,Ürünün beğenilmesi ve iade edilmemesi nedeniyle hiçbir sorun içermeyen olumlu bir metindir.,False
+461,sikayet,odeme_fatura,5,Bilgi dışında kart ücreti kesilmesi ve ücret iadesi talebi nedeniyle finansal bir şikayettir.,False
+462,sorunsuz,yok,0,Ürünün beğenildiği ve görsellerle aynı olduğu belirtildiği için olumlu bir metindir.,False
+463,sikayet,kalite,2,"Ürünün kullanışsız, çok küçük olduğu ve saçı tutmadığı belirtilen net bir eleştiridir.",False
+464,sikayet,kargo_teslimat,3,Kargonun günlerdir teslim edilememesi ve süreçle ilgili talep içermesi nedeniyle kargo şikayetidir.,False
+465,sikayet,odeme_fatura,5,Para iadesinin yapılmaması ve sürecin olumsuzluğu nedeniyle finansal ve operasyonel bir şikayettir.,False
+466,sorunsuz,yok,0,Ürünün sağlam ve güzel geldiğini belirten tamamen olumlu bir metindir.,False
+467,sorunsuz,yok,0,Fiyatın uygun ve ürünün kullanışlı olduğu belirtilen olumlu bir metindir.,False
+468,sikayet,kargo_teslimat,3,Sim kartın bir haftadır getirilmemesi ve kuryeye/firmaya ulaşılamaması kargo şikayetidir.,False
+469,karisik,beden_boyut,0,Beklenenden büyük olmasına rağmen ürünün çok beğenilmesi ve kabul edilmesi karışık durumdur.,False
+470,sorunsuz,yok,0,Paketlemenin güzel ve ürünün kullanışlı olduğu belirtilen olumlu bir metindir.,False
+471,sorunsuz,yok,0,Ürünlerin çok beğenildiğini belirten olumlu bir metindir.,False
+472,sorunsuz,yok,0,Ürünün güzel ve kaliteli olduğu belirtilen olumlu bir metindir.,False
+473,karisik,urun_hasari,0,"Ürünler genel olarak çok beğenilmiş, paketleme ve kargo hızlı bulunmuş, iç içe atılmasından kaynaklı hafif karışıklık önemsizleştirilmiştir.",False
+474,sikayet,odeme_fatura,5,Paranın hesaba geçmemesi sorunu ve yardım talebi nedeniyle finansal bir şikayettir.,False
+475,karisik,beden_boyut,0,Ürünün kaliteli olduğu belirtilmiş ancak bileğe büyük gelmesi sorunu yaşanmıştır.,False
+476,sorunsuz,yok,0,Ürünlerin çok güzel ve şık olduğu belirtilen olumlu bir metindir.,False
+477,sikayet,eksik_yanlis_urun,3,"Yanlış ürün gönderilmesi, kalitesiz olması ve eksik para iadesi yapılması nedeniyle şikayettir.",False
+478,sorunsuz,yok,0,"Çantanın çok beğenildiği, yumuşak ve kullanışlı olduğu belirtilen olumlu bir metindir.",False
+479,sorunsuz,yok,0,Yanlış boyutta ürün gönderilmesine rağmen yorumcu durumdan memnun kalmış ve ürünü benimsemiştir.,False
+480,sikayet,kalite,2,"Ağırlıklı olarak olumsuz, memnuniyetsizlik içeren şikayet metni.",False
+481,sorunsuz,yok,0,Hiçbir sorun veya olumsuzluk içermeyen olumlu metin.,False
+482,sikayet,hizmet_ariza,3,Ocağın bozulması ve servis ücreti talep edilmesi nedeniyle yaşanan sorunu belirtiyor.,False
+483,sorunsuz,yok,0,Olumlu ve memnuniyet belirten sorunsuz metin.,False
+484,sorunsuz,yok,0,Olumlu ürün değerlendirmesi.,False
+485,sikayet,odeme_fatura,4,Yüksek taksit tutarları ve finansal anlaşmazlıklar nedeniyle yaşanan sorun anlatılıyor.,False
+486,sikayet,kalite,2,Ürünün ütüyle bile açılmayan buruşma sorunu ve kalitesizliğinden duyulan pişmanlık ifade ediliyor.,False
+487,sikayet,odeme_fatura,3,Otel rezervasyonu iade ücretinin ödenmemesi nedeniyle yaşanan finansal şikayet.,False
+488,karisik,beden_boyut,0,Ürünü genel olarak beğenme durumu var ancak boyut ve renk konusunda somut eleştiriler içeriyor.,False
+489,sorunsuz,yok,0,Olumlu ve memnuniyet içeren sorunsuz metin.,False
+490,sorunsuz,yok,0,Olumlu değerlendirme.,False
+491,sorunsuz,yok,0,Olumlu ve memnuniyet belirten sorunsuz metin.,False
+492,sorunsuz,yok,0,Olumlu ürün değerlendirmesi.,False
+493,sikayet,odeme_fatura,3,Müşteri hizmetlerinin yanlış yönlendirmesi sonucu ürünün iadeye gitmesiyle ilgili mağduriyet yaşanmış.,False
+494,sorunsuz,yok,0,Olumlu ürün değerlendirmesi.,False
+495,sorunsuz,yok,0,Olumlu ürün değerlendirmesi.,False
+496,sorunsuz,yok,0,Olumlu ürün değerlendirmesi.,False
+497,sikayet,urun_hasari,5,Arızalı ürün satılması ve satıcının ilgilenmemesi nedeniyle hukuki yola başvurulacağı belirtiliyor.,False
+498,sikayet,dolandiricilik_guvenlik,5,Sahte ilan ve para yatırılması suretiyle dolandırıcılık şüphesi ve güvenlik ihlali yaşanmış.,False
+499,sorunsuz,yok,0,Olumlu ifade içeren sorunsuz metin.,False
+500,sorunsuz,yok,0,"Ürünün beklentiyi karşıladığı veya boyutu hakkında bilgi verildiği, sorunsuz bir değerlendirme.",False
+501,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metin.,False
+502,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet belirten bir metin.,False
+503,sikayet,hizmet_ariza,3,Hizmet iptal talebinin yerine getirilmediği ve yasal hakların kullanılmasının engellendiği belirtilen bir şikayet metni.,False
+504,sorunsuz,yok,0,Ürünün kaliteli olduğu ve beğenildiği belirtilen sorunsuz bir metin.,False
+505,sorunsuz,yok,0,Memnuniyet içeren sorunsuz bir değerlendirme.,False
+506,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir metin.,False
+507,sorunsuz,yok,0,Ürünün güzel durduğu belirtilen olumlu bir metin.,False
+508,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir metin.,False
+509,sorunsuz,yok,0,Olumlu nitelikte sorunsuz bir değerlendirme.,False
+510,karisik,kalite,0,Fiyat performans ürünü olduğu belirtilerek genel olarak kabul edilen ancak kısmi kalite eleştirisi barındıran karışık bir metin.,False
+511,sikayet,hizmet_ariza,4,İnternet kesintisi ve müşteri hizmetlerine ulaşılamama sorunları nedeniyle mağduriyet içeren şikayet metni.,False
+512,sikayet,hizmet_ariza,3,Şoförün tehlikeli araç kullanımı ve çalışmayan klima nedeniyle hizmet kalitesizliğini belirten şikayet metni.,False
+513,sikayet,urun_hasari,5,Kötü işlem sonucu oluşan sağlık/görsel kusur ve ek masraf nedeniyle yapılan şikayet metni.,False
+514,sorunsuz,yok,0,Zamanında teslimat övgüsü içeren sorunsuz metin.,False
+515,sorunsuz,yok,0,Olumlu ve memnuniyet içeren sorunsuz metin.,False
+516,sikayet,hizmet_ariza,4,Uzun süredir çözülemeyen internet kopmaları ve hizmet alamama nedeniyle oluşturulan şikayet metni.,False
+517,sikayet,odeme_fatura,5,Para iadesi/cayma hakkının kullandırılmadığı ve yüksek ücret alındığı belirtilen maddi kayıp/hizmet şikayeti.,False
+518,sikayet,kargo_teslimat,3,Kargonun günlerdir teslim edilmemesi ve ilgisizlik nedeniyle oluşturulan kargo/teslimat şikayeti.,False
+519,sorunsuz,yok,0,İlk açtığında koktuğu ancak sonradan geçip kullanıcının ürünü beğendiği durum kural 7 gereği bilgi niteliğindedir; sorunsuz kategorisindedir.,False
+520,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+521,karisik,urun_hasari,0,Ürün elinde kopmuş ve rengi yanlış gelmiş olmasına rağmen küçük bir olumlu ifade eklendiği için karışıktır.,False
+522,sorunsuz,yok,0,Hiçbir sorun içermeyen tamamen olumlu bir değerlendirmedir.,False
+523,sikayet,odeme_fatura,5,Kredi kartından kesilen aidatın iadesi talep edilmekte ve yasal yollara başvurulacağı belirtilmektedir.,False
+524,karisik,urun_hasari,0,Genel olarak ürünler beğenilse de kırık ürün gönderilmesi nedeniyle somut bir eleştiri ve kusur bulunmaktadır.,False
+525,sorunsuz,yok,0,"Hiçbir sorun barındırmayan, tamamen memnuniyet belirten bir metindir.",False
+526,sikayet,hizmet_ariza,4,Uçak seferinin gecikmesi ve tazminat talebine dönüş yapılmaması nedeniyle yaşanan mağduriyettir.,False
+527,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirmedir.,False
+528,sorunsuz,yok,0,Üründen memnun kalındığını belirten olumlu bir metindir.,False
+529,sikayet,kalite,3,Ürünün alerji yapması ve satıcıya ulaşılamaması nedeniyle açık bir şikayet bildirilmiştir.,False
+530,sikayet,kalite,3,"Ürünlerin kalitesiz olması, boyutların uymaması ve defolu ürün gönderilmesi nedeniyle şikayettir.",False
+531,sikayet,hizmet_ariza,4,Kasko ve sigorta kapsamında eksik ödeme yapılması ve tüketicinin mağdur edilmesiyle ilgili şikayettir.,False
+532,sorunsuz,yok,0,Ürünün kalitesinden ve kargo hızından duyulan memnuniyeti ifade eden olumlu bir metindir.,False
+533,sikayet,dolandiricilik_guvenlik,5,Adına yüksek tutarlı hesap açılması ve kişisel bilgilerin ele geçirilmesi şüphesiyle ilgili güvenlik şikayetidir.,False
+534,sorunsuz,yok,0,Olumlu ve sorunsuz bir ürün değerlendirmesidir.,False
+535,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir metindir.,False
+536,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu bir yorumdur.,False
+537,sorunsuz,yok,0,Memnuniyet içeren olumlu bir değerlendirmedir.,False
+538,sorunsuz,yok,0,Ürünün kalitesini öven olumlu bir ifadedir.,False
+539,sikayet,odeme_fatura,5,Esnek hesap faiz kesintisinin normalin çok üzerinde yapılması ve iadesinin istenmesiyle ilgili finansal şikayettir.,False
+540,sorunsuz,yok,0,"Hiçbir sorun veya eleştiri yok, ürün beğenilmiş ve olası bir koku iddiası reddedilmiştir.",False
+541,sorunsuz,yok,0,Ürün beğenilmiş ve olumlu görüş bildirilmiştir.,False
+542,sikayet,odeme_fatura,5,ATM'nin parayı yutması ve iade edilmemesi nedeniyle para kaybı ve hukuki süreç tehdidi mevcuttur.,False
+543,sorunsuz,yok,0,Üründen ve hediye gönderilmesinden memnuniyet duyulmuştur.,False
+544,sorunsuz,yok,0,Ürün beğenilmiş ve tekrar satın alınmıştır.,False
+545,sorunsuz,yok,0,Ürün beğenilmiş ve beklentinin üzerinde bulunmuştur.,False
+546,sorunsuz,yok,0,Ürün çok beğenilmiş ve olumlu puan verilmiştir.,False
+547,karisik,beden_boyut,0,Ürün genel olarak kabul edilmiş ancak boyutsal olarak büyük olduğu eleştirisi yapılmıştır.,False
+548,sikayet,musteri_hizmetleri,4,Şubeye ve müşteri hizmetlerine ulaşılamaması ve blokenin kaldırılmaması sorunu vardır.,False
+549,sorunsuz,yok,0,Koku geçici bir durum olup kendiliğinden kaybolduğu için kılavuz kuralı gereği eleştiri değil bilgidir.,False
+550,sorunsuz,yok,0,Ürün görseldeki gibi ve beğenilmiştir.,False
+551,sorunsuz,yok,0,Ürün hayal edilenden daha güzel ve sağlam bulunarak övülmüştür.,False
+552,karisik,beden_boyut,0,Ürün beğenilmiş ancak küçük geldiği için iade edilmiştir.,False
+553,sorunsuz,yok,0,Lastik kalitesi övülmüş ve olumlu değerlendirilmiştir.,False
+554,sikayet,hizmet_ariza,2,"Personelin yanlış üslubu, kapatma tavrı ve fiş verilmemesi gibi hizmet kusurları anlatılmıştır.",False
+555,sikayet,eksik_yanlis_urun,3,İstenen ürünün aynısı gelmemiştir.,False
+556,sorunsuz,yok,0,Ürün kaliteli ve fiyatına göre çok iyi bulunmuştur.,False
+557,sorunsuz,yok,0,Ürünler beğenilmiştir.,False
+558,sorunsuz,yok,0,Fiyat ve kargolama süreci başarılı bulunmuştur.,False
+559,sikayet,hizmet_ariza,5,Kuaför hizmeti sonucunda saçların yanması ve kopması nedeniyle ciddi hizmet kusuru ve mağduriyet vardır.,False
+560,sorunsuz,yok,0,Hiçbir sorun veya olumsuzluk içermeyen olumlu bir metin olduğundan sorunsuz türündedir.,False
+561,sikayet,kalite,3,Ürünün kopması somut bir kalite sorunu oluşturduğu ve hediyeye yönelik alaycı/eleştirel bir yaklaşım bulunduğu için şikayet türündedir.,False
+562,sorunsuz,yok,0,"Hiçbir sorun içermeyen, tamamen memnuniyet belirten bir metin olduğu için sorunsuz türündedir.",False
+563,sikayet,odeme_fatura,5,Maaş hesabına haksız yere bloke konulması ve para kaybı/hukuki durum barındırması nedeniyle şikayet türündedir.,False
+564,karisik,kalite,0,Ürünün genel olarak beğenilmesine rağmen renk atması şeklinde küçük bir kusur kabul edildiği için karisik türündedir.,False
+565,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme olduğu için sorunsuz türündedir.,False
+566,sorunsuz,yok,0,Tamamen olumlu ve tavsiye niteliğinde bir metin olduğundan sorunsuz türündedir.,False
+567,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir metin olduğu için sorunsuz türündedir.,False
+568,karisik,beden_boyut,0,Ürünün küçük olması bir boyut eleştirisi içermesine rağmen iyi tuttuluğu için kabul edildiğinden karisik türündedir.,False
+569,karisik,kalite,0,Çantanın beğenilmesine rağmen kulplarının beklendiği gibi olmaması somut bir kusur/kalite eleştirisi barındırdığı için karisik türündedir.,False
+570,sikayet,dolandiricilik_guvenlik,5,Hesabın çalınması ve güvenlik sorunu teşkil etmesi nedeniyle şikayet türündedir.,False
+571,sikayet,hizmet_ariza,3,Kampanya hakkının verilmemesi ve müşteri hizmetlerinin çözüm bulamaması nedeniyle şikayet türündedir.,False
+572,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme olduğu için sorunsuz türündedir.,False
+573,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesi olduğu için sorunsuz türündedir.,False
+574,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğundan sorunsuz türündedir.,False
+575,sikayet,odeme_fatura,3,Kampanya ödülünün verilmemesi ve maddi hak kaybı yaşatılması nedeniyle şikayet türündedir.,False
+576,karisik,kalite,0,Plastik olmasına rağmen güzel durduğu belirtilerek malzemenin kabul edildiği karisik türündedir.,False
+577,sorunsuz,yok,0,"Tamamen memnuniyet içeren, hiçbir kusur barındırmayan olumlu bir metin olduğundan sorunsuz türündedir.",False
+578,sorunsuz,yok,0,Ürünün beğenildiği ve olumlu geri bildirim verildiği için sorunsuz türündedir.,False
+579,sorunsuz,yok,0,Ürün beğenilmiş olup hediyenin olmaması ise kılavuza göre küçük bir detay/istek olup ciddi bir kusur oluşturmadığından sorunsuz türündedir.,False
+580,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metin.,False
+581,sorunsuz,yok,0,Ürünün sorunsuz ve harika ulaştığını belirten olumlu bir metin.,False
+582,sikayet,eksik_yanlis_urun,3,Eksik ve yanlış ürün gelmesi ile tedarik/stok sorunları anlatıldığı için şikayet türündedir.,False
+583,sikayet,kalite,2,Renklerin alakasız ve boyutunun küçük olduğu somut eleştirileri içerir.,False
+584,sorunsuz,yok,0,Olumlu bir ürün değerlendirmesidir.,False
+585,sikayet,odeme_fatura,5,Maaş hesabına yasal sınırın üzerinde bloke konulması ve para kaybı yaşanması nedeniyle aciliyeti yüksektir.,False
+586,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metindir.,False
+587,sikayet,beden_boyut,1,Ürünün beklentiden küçük gelmesiyle ilgili küçük bir kusur içerir.,False
+588,sorunsuz,yok,0,Sorunsuz ve beğenilerek alındığı belirtilmiştir.,False
+589,sorunsuz,yok,0,Kaliteli olduğunu belirten olumlu bir ifadedir.,False
+590,sorunsuz,yok,0,Olumlu nitelikte bir ürün değerlendirmesidir.,False
+591,sikayet,odeme_fatura,5,Sigorta hasar ödemesinin yapılmaması ve yasal yollara başvurma tehdidi içerir.,False
+592,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak biraz büyük beklendiği için puan kırılmıştır; kabul edilebilir somut eleştiri barındırır.,False
+593,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet içeren bir ifadedir.,False
+594,sikayet,odeme_fatura,3,İptal edilen rezervasyonun kapora ücretinin iade edilmemesi nedeniyle finansal kayıp ve şikayet konusudur.,False
+595,sorunsuz,yok,0,Hızlı ulaştığı ve çok beğenildiği belirtilen olumlu bir metindir.,False
+596,sikayet,kalite,3,Ürünün boyasının soyulması ve parçalarının kırılması gibi kalite sorunları anlatılmaktadır.,False
+597,sikayet,odeme_fatura,5,ATM'nin parayı yutması ve paranın kullanılamaması para kaybı/mağduriyet yaratmaktadır.,False
+598,sorunsuz,yok,0,Ürünü tavsiye eden olumlu bir metindir.,False
+599,sikayet,urun_hasari,2,Çiğköftenin içinden sert ve büyük marul sapı çıkması ürün hasarı/kusuru olarak değerlendirilmiştir.,False
+600,sorunsuz,yok,0,"Hiçbir sorun veya eleştiri içermediği, olumlu ifadeler yer aldığı için sorunsuz türündedir.",False
+601,sikayet,hizmet_ariza,3,Hizmetin durdurulması ve faturaların gönderilmemesi gibi somut şikayetler içerdiği için sikayet türündedir.,False
+602,sorunsuz,yok,0,Ürünün şık olduğunu belirten olumlu bir metin olduğu için sorunsuz türündedir.,False
+603,sikayet,dolandiricilik_guvenlik,5,İzinsiz gelen finansal mesaj ve dolandırıcılık şüphesi içerdiği için sikayet türündedir ve güvenlik kategorisindedir.,False
+604,sorunsuz,yok,0,Ürünün rahatlığı ve kalitesi övüldüğü için sorunsuz türündedir.,False
+605,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirme olduğu için sorunsuz türündedir.,False
+606,sikayet,hizmet_ariza,2,Hizmetin (ilaçlama) yapılmaması ve yaşanan sıkıntılar nedeniyle sikayet türündedir.,False
+607,sikayet,odeme_fatura,5,Para iadesi yapılmaması ve yasal yollara başvurulacağı belirtildiği için sikayet türündedir ve ödeme faturası ile ilgilidir.,False
+608,sikayet,odeme_fatura,3,Depozito ücretinin yatırılmadığına dair maddi talep içerdiği için sikayet türündedir ve ödeme faturası kategorisindedir.,False
+609,sikayet,urun_hasari,3,Ürünün kırık geldiği belirtildiği için sikayet türündedir ve ürün hasarı kategorisindedir.,False
+610,sikayet,hizmet_ariza,3,Hattın açılmaması ve müşteri hizmetlerinden destek alınamaması nedeniyle sikayet türündedir.,False
+611,sorunsuz,yok,0,Hediye ürünün çok beğenildiği ve olumlu bir deneyim olduğu için sorunsuz türündedir.,False
+612,sorunsuz,yok,0,Ürünün çok beğenildiğini ifade eden olumlu bir metin olduğundan sorunsuz türündedir.,False
+613,sorunsuz,yok,0,Ürünün beğenildiği ifade edilen olumlu bir yorum olduğu için sorunsuz türündedir.,False
+614,sorunsuz,yok,0,Fiyat performans açısından olumlu bir değerlendirme içerdiği için sorunsuz türündedir.,False
+615,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu bir yorum olduğu için sorunsuz türündedir.,False
+616,sikayet,dolandiricilik_guvenlik,5,Kişisel bilgilerin güvenliği ve olası hesap açılışlarına karşı yasal uyarı içerdiği için sikayet türündedir.,False
+617,sorunsuz,yok,0,"Ürünün güzel geldiğini belirten olumlu bir değerlendirmedir, sorunsuz türündedir.",False
+618,sikayet,eksik_yanlis_urun,3,Satın alınan ürünün gelmediği belirtildiği için sikayet türündedir ve eksik ürün kategorisindedir.,False
+619,sorunsuz,yok,0,Ürünün kalitesi ve kumaşı övülerek tam memnuniyet bildirildiği için sorunsuz türündedir.,False
+620,karisik,kalite,0,Ürünün basit durduğu belirtilse de fiyat performans ürünü denilerek kabul edildiği için karisik türündedir.,False
+621,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir metin olduğu için sorunsuz türündedir.,False
+622,sorunsuz,yok,0,Hiçbir sorun içermeyen olumlu bir değerlendirme olduğu için sorunsuz türündedir.,False
+623,sikayet,dolandiricilik_guvenlik,5,Kişinin bilgisi dışında adına hesap açılması güvenlik ve dolandırıcılık sorunu teşkil ettiğinden sikayet türündedir.,False
+624,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet belirten bir metin olduğu için sorunsuz türündedir.,False
+625,sorunsuz,yok,0,Ürünü çok beğenen olumlu bir yorum olduğu için sorunsuz türündedir.,False
+626,sorunsuz,yok,0,Ürünün kalitesinden ve şıklığından övgüyle bahsedilen sorunsuz bir metindir.,False
+627,sorunsuz,yok,0,Kısa ve olumlu bir değerlendirme olduğu için sorunsuz türündedir.,False
+628,sorunsuz,yok,0,Ürün ve paketlemeden son derece memnun kalınan olumlu bir metindir.,False
+629,sorunsuz,yok,0,Her şeyin harika olduğunu belirten olumlu bir metindir.,False
+630,sikayet,kalite,2,Ürünün kalitesine yönelik eleştiri ve kargo gecikmesi barındırdığı için sikayet türündedir.,False
+631,sikayet,urun_hasari,3,Ürünün kopuk gelmesi açık bir hasar ve kusur olduğu için sikayet türündedir.,False
+632,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir ifade olduğundan sorunsuz türündedir.,False
+633,sorunsuz,yok,0,Üründen memnun kalınan ve hediyeye teşekkür edilen olumlu bir metindir.,False
+634,sikayet,odeme_fatura,5,Kampanya vaadiyle bonus verilmesi gerekirken tam tersi kesinti yapılması ve çözüme ulaşılmaması finansal sorundur.,False
+635,sorunsuz,yok,0,Beğeni ve memnuniyet belirten sorunsuz bir metindir.,False
+636,sorunsuz,yok,0,Ürünün beğenildiğini ve severek kullanıldığını belirten sorunsuz bir metindir.,False
+637,karisik,kalite,0,Kusur belirtilmesine rağmen 'yine de iş görür' denilerek ürün kabul edildiği için karisik türündedir.,False
+638,sikayet,urun_hasari,5,Gıdada biyolojik oluşum/kabarcık olması ciddi bir ürün kusuru olduğundan sikayet türündedir.,False
+639,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir metindir.,False
+640,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+641,sikayet,hizmet_ariza,3,Kart üzerinde işlem kısıtı sorunu ve çözüm talebi var.,False
+642,sorunsuz,yok,0,Ürünün çok beğenildiğini belirten olumlu bir metin.,False
+643,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak ölçülere dikkat edilmesi gerektiği şeklinde somut bir uyarı var.,False
+644,sikayet,odeme_fatura,5,Erken kredi kapama yapılmasına rağmen faiz indirimi yapılmaması nedeniyle finansal mağduriyet var.,False
+645,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet belirten bir metin.,False
+646,sikayet,hizmet_ariza,3,Otel hizmetinin kötü olması ve eleştiri içeren yorumun yayınlanmaması nedeniyle şikayet bulunmaktadır.,False
+647,karisik,urun_hasari,0,Ürünün genelini beğenmesine rağmen bir tanesinin kırık gelmesi nedeniyle somut eleştiri içeren karışık bir durumdur.,False
+648,sikayet,kargo_teslimat,3,Kargonun adrese gelmesine rağmen getirilmediği söylenmesi ve günlerdir teslim edilmemesi kargo sorunudur.,False
+649,sorunsuz,yok,0,Fiyatına göre çok güzel olduğu belirtilen olumlu bir metin.,False
+650,sikayet,beden_boyut,1,Ürünün çok küçük olması nedeniyle beğenilmediği ifade edilen şikayet metni.,False
+651,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme.,False
+652,karisik,kalite,0,Günlük kullanım için uygun görülmese de ekstra işler için iyi olduğu belirtilerek ürün kabul edilmiştir.,False
+653,sikayet,dolandiricilik_guvenlik,5,Hesaptaki paranın izinsiz bir oyuna harcanarak kaybolması güvenlik ve para kaybı sorunu oluşturur.,False
+654,sikayet,odeme_fatura,2,Kampanya koşuluna rağmen kargo ücreti alınması ödeme/fatura kategorisinde şikayet konusudur.,False
+655,sikayet,kalite,2,Ürünün çok kötü olduğunu belirten olumsuz bir şikayet.,False
+656,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir değerlendirme.,False
+657,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme.,False
+658,sorunsuz,yok,0,Memnuniyet belirten olumlu bir metin.,False
+659,sikayet,kalite,3,"Kumaşın hemen bozulması, sert olması ve iade alınmaması nedeniyle ciddi kalite ve hizmet şikayeti.",False
+660,sikayet,hizmet_ariza,5,Tüketici Mahkemesi'ne başvurulacağı belirtilen ve sıfır araçta çözülemeyen bir yazılım arızası anlatıldığı için 5 aciliyetli şikayettir.,False
+661,sorunsuz,yok,0,Ürün kalitesinden ve performansından tamamen memnun kalınmıştır.,False
+662,sorunsuz,yok,0,Henüz yaşanmamış kararma endişesi sorunsuz kabul edilir.,False
+663,sorunsuz,yok,0,Herhangi bir sorun veya olumsuzluk içermeyen olumlu bir metindir.,False
+664,sorunsuz,yok,0,Henüz yaşanmamış bir sorun için endişe bildirilmiş olup mevcut bir sorun yoktur.,False
+665,sikayet,urun_hasari,3,Üründe yaşanan arıza ve servis sürecindeki mağduriyet nedeniyle şikayettir.,False
+666,sorunsuz,yok,0,Üründen tam memnuniyet ifade eden olumlu bir metindir.,False
+667,karisik,beden_boyut,0,Ürünün boyutu hakkında küçük bir kusur belirtilmiş olup ürün reddedilmemiştir.,False
+668,sorunsuz,yok,0,Olumlu ve sorunsuz bir deneyim aktarılmıştır.,False
+669,sorunsuz,yok,0,Ürün kalitesi ve kargodan memnuniyet belirtilmiştir.,False
+670,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+671,sorunsuz,yok,0,"Ürün fiyatına göre beğenilmiş, olumlu bir değerlendirmedir.",False
+672,sorunsuz,yok,0,Üründen memnuniyet ve su geçirmezlik bilgisi paylaşılmıştır.,False
+673,sorunsuz,yok,0,"Gelecekteki sipariş için iyi dilek temennisi vardır, mevcut sorun yoktur.",False
+674,sorunsuz,yok,0,Hızlı teslimat için teşekkür edilen olumlu bir metindir.,False
+675,sikayet,kalite,2,Ürünün renginin soluk olduğu ve hemen kararacağı tespitiyle kalite eleştirisi yapılmıştır.,False
+676,sorunsuz,yok,0,Ürünün kalitesinden memnuniyet ifade eden olumlu bir metindir.,False
+677,sikayet,hizmet_ariza,4,İnternet kesintisi ve müşteri hizmetlerine ulaşılamaması nedeniyle hizmet arızası şikayetidir.,False
+678,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak büyük gelmesi ve kutu beklentisinin karşılanmaması nedeniyle somut eleştiri barındırır.,False
+679,sikayet,odeme_fatura,5,Onaysız ve kapalı olmasına rağmen yansıtılan mobil ödeme faturası nedeniyle maddi kayıp ve itiraz içeren şikayettir.,False
+680,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+681,sikayet,kalite,2,Üründe kısa ip ve sağlam olmayan inci kusurları belirtilmiş.,False
+682,sorunsuz,yok,0,Üründen memnun kalındığı belirtilmiş.,False
+683,sorunsuz,yok,0,"Kargo sürecinin hızlı olduğu belirtilmiş, sorun yok.",False
+684,sorunsuz,yok,0,Ürünün kalitesi ve kullanışlılığı övülmüş.,False
+685,sikayet,urun_hasari,5,Nakliye sırasında eşyalara zarar verilmesi ve hırsızlık yapılması anlatılmış.,False
+686,sorunsuz,yok,0,Ürünün çok beğenildiği ifade edilmiş.,False
+687,sikayet,kalite,2,Ürünün boyutu ve çabuk gevşemesi ile ilgili somut eleştiri var.,False
+688,sorunsuz,yok,0,Beklenenden kaliteli olduğu belirtilerek övülmüş.,False
+689,sorunsuz,yok,0,Ürünün çok güzel olduğu belirtilmiş.,False
+690,sorunsuz,yok,0,Ürün ve paketleme çok güzel bulunmuş.,False
+691,sorunsuz,yok,0,Görünümünün hoş olduğu belirtilmiş.,False
+692,sikayet,urun_hasari,3,Ürünün kırık gelmesi ve iadenin kabul edilmemesi sorunu anlatılmış.,False
+693,sikayet,odeme_fatura,5,Ücret iadesinin yapılmaması ve Tüketici Hakem Heyeti'ne başvurulacağı belirtilmiş.,False
+694,sikayet,hizmet_ariza,4,Uzun süren elektrik kesintisi ve hizmet alınamaması şikayet edilmiş.,False
+695,sorunsuz,yok,0,Ürünün kullanışlı olduğu belirtilerek teşekkür edilmiş.,False
+696,sikayet,odeme_fatura,5,Havale ile yapılan yüklemenin yapılmaması ve paranın iade edilmemesi sorunu var.,False
+697,sikayet,kargo_teslimat,3,Kargonun gümrükte uzun süre bekletilmesi ve sonuç alınamaması sorunu.,False
+698,sorunsuz,yok,0,Ürünün muhteşem olduğu belirtilerek övülmüş.,False
+699,karisik,beden_boyut,0,Boyutunun küçük olmasına rağmen genel olarak beğenildiği belirtilmiş.,False
+700,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+701,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+702,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+703,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+704,sikayet,kalite,2,"Ağırlıklı olarak olumsuz, kalite ve renk konusunda şikayet barındırıyor.",False
+705,karisik,beden_boyut,0,Somut bir eleştiri (küçük çıkması) var ancak yorumcu bunu kabul edip ürünü beğeniyor.,False
+706,sikayet,odeme_fatura,5,Para yatırılmasına rağmen hesaba geçmemesi ve iade talebi nedeniyle finansal bir şikayettir.,False
+707,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+708,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+709,sorunsuz,yok,0,Henüz gerçekleşmemiş bir endişe ('kararma yapar diye düşünüyorum') sorunsuz kabul edilir.,False
+710,sikayet,odeme_fatura,5,Paranın hesaba geçmemesi nedeniyle ödeme ve bakiye şikayeti içermektedir.,False
+711,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+712,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+713,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+714,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+715,sikayet,kalite,3,Kalitenin sıfır olması ve ürünün kusurlu/eksik gönderilmesi nedeniyle şikayet barındırır.,False
+716,sikayet,urun_hasari,3,Ürünün kısa sürede yırtılması ve deforme olması nedeniyle ürün hasarı/kalite şikayetidir.,False
+717,sikayet,hizmet_ariza,3,Otobüsün sefere çıkmaması ve toplu taşıma hizmetindeki aksaklıklar nedeniyle hizmet arızası şikayetidir.,False
+718,sikayet,kargo_teslimat,3,Kargonun teslim edilmemesine rağmen 'evde yoktunuz' denilmesi kargo teslimat şikayetidir.,False
+719,sorunsuz,yok,0,Zayıf veya nötr bir ifade ('iş görür') barındırsa da somut bir kusur veya eleştiri içermediğinden sorunsuzdur.,False
+720,sorunsuz,yok,0,"Hiçbir sorun veya eleştiri içermeyen, olumlu bir ürün değerlendirmesidir.",False
+721,sikayet,kargo_teslimat,3,Kartın uzun süredir teslim edilmemesi ve verilen sözlerin tutulmaması nedeniyle bir kargo ve teslimat şikayetidir.,False
+722,sorunsuz,yok,0,Ürünün çok beğenildiğini belirten olumlu ve sorunsuz bir metindir.,False
+723,sikayet,hizmet_ariza,4,İnternetin sürekli kesilmesi ve hizmet alınamaması nedeniyle kök sorun hizmet arızasıdır.,False
+724,sorunsuz,yok,0,Ürünün görselle aynı ve güzel olduğunu belirten sorunsuz bir değerlendirmedir.,False
+725,sikayet,eksik_yanlis_urun,3,Ürünlerden bazılarının boyutsal uyumsuzluğu ve kilit parçasının eksik olması nedeniyle eksik/yanlış ürün şikayetidir.,False
+726,sorunsuz,yok,0,Ürünün çok beğenildiğini belirten olumlu bir metindir.,False
+727,sikayet,kalite,2,"Ürünün beklentileri karşılamadığı, göründüğü gibi olmadığı ve kalitesiz olduğunu belirten şikayettir.",False
+728,sorunsuz,yok,0,Ürünün çok beğenildiğini ifade eden olumlu ve sorunsuz bir metindir.,False
+729,sorunsuz,yok,0,Ürünün şık olduğunu belirten olumlu ve sorunsuz bir değerlendirmedir.,False
+730,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu bir metindir.,False
+731,sorunsuz,yok,0,Ürünün hoş ve şık olduğunu belirten sorunsuz bir metindir.,False
+732,sorunsuz,yok,0,Ürünün çok şık ve kullanışlı olduğunu belirten olumlu bir değerlendirmedir.,False
+733,sorunsuz,yok,0,Ürünün beğenildiğini belirten kısa ve olumlu bir metindir.,False
+734,sorunsuz,yok,0,Ürünün sağlam geldiğini ve kullanışlı olduğunu belirten olumlu bir değerlendirmedir.,False
+735,sikayet,odeme_fatura,3,Üyelik iptal edilmesine rağmen yenilenmesi ve haksız yere ücret yansıtılması ödeme ve fatura sorunudur.,False
+736,sorunsuz,yok,0,Ürünün kaliteli ve hızlı teslim edildiğini belirten olumlu bir metindir.,False
+737,sorunsuz,yok,0,Ürünün muhteşem ve şık olduğunu belirten sorunsuz bir değerlendirmedir.,False
+738,sorunsuz,yok,0,Ürünün uygun fiyatlı ve çok güzel olduğunu belirten olumlu bir metindir.,False
+739,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir müşteri değerlendirmesidir.,False
+740,sikayet,urun_hasari,3,Ürün kırık ve kalitesiz geldiği için ağırlıklı olarak olumsuz ve şikayettir.,False
+741,sorunsuz,yok,0,"Hiçbir sorun içermeyen, tamamen olumlu bir metindir.",False
+742,karisik,kalite,0,Ürün genel olarak beğenilmiş ancak uzun olması somut bir eleştiri olarak belirtilmiştir.,False
+743,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirmedir.,False
+744,sorunsuz,yok,0,Sorun içermeyen olumlu bir değerlendirmedir.,False
+745,sorunsuz,yok,0,Memnuniyet belirten sorunsuz bir metindir.,False
+746,sorunsuz,yok,0,Olumlu ve kısa bir beğenidir.,False
+747,sikayet,odeme_fatura,5,Para yüklemesinin hesaba geçmemesi ve iade yapılmaması nedeniyle finansal bir şikayettir.,False
+748,sorunsuz,yok,0,Ürünü çok beğendiğini belirten sorunsuz bir metindir.,False
+749,sorunsuz,yok,0,Olumlu bir kullanıcı deneyimidir.,False
+750,sorunsuz,yok,0,Henüz yaşanmamış bir kararma endişesi kılavuza göre sorunsuz sayılır.,False
+751,sorunsuz,yok,0,Olumlu bir değerlendirmedir.,False
+752,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet içeren bir metindir.,False
+753,sikayet,urun_hasari,3,"Ürünün beklentiden küçük, lekeli ve çizikli olması ürün hasarı/kalite şikayetidir.",False
+754,sikayet,hizmet_ariza,3,Kurye randevusunun tek taraflı ertelenmesi ve hizmetin aksaması şikayettir.,False
+755,sorunsuz,yok,0,Olumlu bir kullanıcı yorumudur.,False
+756,karisik,eksik_yanlis_urun,0,Ürün genel olarak beğenilmiş ancak klipsin eksik olması somut bir kusurdur.,False
+757,sorunsuz,yok,0,Olumlu bir başkasının deneyimi aktarımıdır.,False
+758,sikayet,kalite,2,Ürünün görsele uymaması ve beğenilmemesi kalite/tanım şikayetidir.,False
+759,sikayet,hizmet_ariza,4,İnternet altyapı ve bağlantı sorunlarının çözülmemesi hizmet arızası şikayetidir.,False
+760,sikayet,kalite,5,Ürünün garanti kapsamında haksız yere ücret talep edilmesi ve Tüketici Hakem Heyeti'ne başvurulacak olması nedeniyle aciliyeti en yüksek şikayettir.,False
+761,sorunsuz,yok,0,Metin tamamen olumlu övgü içerdiği için sorunsuzdur.,False
+762,sikayet,urun_hasari,5,Gelen yumurtaların içi kurt dolu ve sağlığı tehdit eden ağır gıda kusurları barındırmaktadır.,False
+763,karisik,kalite,0,"Çantanın dokusunu ve genişliğini beğenmiş, ancak dikişlerinin sökülmesi somut bir eleştiri olduğundan karışıktır.",False
+764,sikayet,hizmet_ariza,5,"İnternet kesintisi, haksız faturalandırma ve icra takibi gibi hukuki süreçleri içeren ciddi bir hizmet şikayetidir.",False
+765,sikayet,kalite,2,Renklerin beklentiden farklı olması somut bir kalite/görsel eleştirisidir.,False
+766,sorunsuz,yok,0,Görseldeki gibi güzel ifadesi olumlu ve sorunsuz bir metindir.,False
+767,sikayet,odeme_fatura,5,Kullanılmayan yayın için haksız yere fatura çıkarılması ve icra tehdidi gibi finansal/hizmet sorunları barındırmaktadır.,False
+768,sorunsuz,yok,0,Ürünün tam istenildiği gibi gelmesi nedeniyle sorunsuzdur.,False
+769,sorunsuz,yok,0,Ürünün beğenilmesi üzerine olumlu ve sorunsuz bir metindir.,False
+770,sikayet,dolandiricilik_guvenlik,5,Kullanıcının dolandırılması ve maddi kayıp yaşaması söz konusudur.,False
+771,sorunsuz,yok,0,Ürünün harika ve kaliteli bulunması nedeniyle sorunsuzdur.,False
+772,sorunsuz,yok,0,Kargo ve paketleme sürecinin övülmesi nedeniyle sorunsuzdur.,False
+773,sikayet,kargo_teslimat,3,Siparişin gelmemesine rağmen teslim edildi görünmesi bir kargo ve teslimat sorunudur.,False
+774,sorunsuz,yok,0,Ürünün beğenilmesi olumlu ve sorunsuz bir metindir.,False
+775,sorunsuz,yok,0,Olumsuz ön yargıların aksine ürünün çok beğenilmesi sorunsuz bir deneyimdir.,False
+776,sorunsuz,yok,0,Ürünün büyük ve sağlam gelmesi olumlu ve sorunsuzdur.,False
+777,karisik,beden_boyut,0,Ürün biraz küçük gelmiş ancak renkleri beğenildiği için karışıktır.,False
+778,sorunsuz,yok,0,Çantanın mükemmel bulunması ve kargonun hızlı olması sorunsuz bir övgüdür.,False
+779,sikayet,kalite,2,Ürünün çok küçük ve renklerinin alakasız olması nedeniyle şikayettir.,False
+780,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin olduğundan sorunsuz türündedir.,False
+781,sikayet,musteri_hizmetleri,3,Kimlik doğrulama hatası ve müşteri hizmetlerine bağlanamama sorunu nedeniyle şikayet türündedir.,False
+782,sorunsuz,yok,0,Ürünün beklentiyi karşıladığı ve memnuniyet belirten olumlu bir metin olduğundan sorunsuz türündedir.,False
+783,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğundan sorunsuz türündedir.,False
+784,sorunsuz,yok,0,Hediyenin beğenildiğini belirten olumlu bir metin olduğundan sorunsuz türündedir.,False
+785,sikayet,odeme_fatura,3,Bankanın hatalı icra kaydı çıkarması ve kredi/kart vermemesi nedeniyle şikayet türündedir.,False
+786,sorunsuz,yok,0,Fiyat performans açısından olumlu bir değerlendirme olduğundan sorunsuz türündedir.,False
+787,sikayet,musteri_hizmetleri,3,Müşteri hizmetlerine uzun süre bağlanamama ve ilgisizlik şikayeti içerdiği için sikayet türündedir.,False
+788,sorunsuz,yok,0,Ürünün çok beğenildiğini ifade eden olumlu bir metin olduğundan sorunsuz türündedir.,False
+789,karisik,beden_boyut,0,Ürünün bol geldiği eleştirisi olmasına rağmen uygun fiyatı nedeniyle kabul edildiği için karisik türündedir.,False
+790,sorunsuz,yok,0,"Tokaların iyi olduğu belirtilmiş, hediye olmaması ise somut bir kusur veya eleştiri sayılmadığından sorunsuz türündedir.",False
+791,sorunsuz,yok,0,Üründen duyulan memnuniyeti belirten olumlu bir metin olduğundan sorunsuz türündedir.,False
+792,sorunsuz,yok,0,Tamamen olumlu ve tavsiye niteliğinde bir metin olduğundan sorunsuz türündedir.,False
+793,sikayet,urun_hasari,3,Ürünün kırık ve görselden farklı gelmesi nedeniyle şikayet türündedir.,False
+794,sorunsuz,yok,0,Ürünün çok güzel olduğunu belirten olumlu bir metin olduğundan sorunsuz türündedir.,False
+795,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir metin olduğundan sorunsuz türündedir.,False
+796,sorunsuz,yok,0,"Ürünün rahat ve şık bulunarak beğenildiği olumlu bir metindir, sorunsuz türündedir.",False
+797,sorunsuz,yok,0,Çantanın beğenildiğini ifade eden olumlu bir metin olduğundan sorunsuz türündedir.,False
+798,sikayet,dolandiricilik_guvenlik,5,İşletme hesabının kapatılması ve para istenmesi gibi güvenlik ve dolandırıcılık şüphesi içeren bir durum olduğu için sikayet türündedir.,False
+799,sorunsuz,yok,0,Olumlu ve teşekkür içeren bir metin olduğundan sorunsuz türündedir.,False
+800,karisik,kalite,0,"Yorumcu ürünü genel olarak beğeniyor ve eksiklik olarak belirttiği detay ürünün kullanımına engel bir kusur değil, bu yüzden karisik olarak etiketlendi.",False
+801,sikayet,hizmet_ariza,4,Hizmet sırasında verilen zararın giderilmemesi ve sürecin tıkanması nedeniyle sikayet türündedir ve hizmet_ariza kategorisindedir.,False
+802,sikayet,urun_hasari,3,Ürünün kırık/kopuk gelmesi somut bir hasar şikayetidir.,False
+803,sorunsuz,yok,0,Herhangi bir sorun veya eleştiri içermeyen tamamen olumlu bir metindir.,False
+804,sikayet,hizmet_ariza,2,İstenmeyen mesajlar nedeniyle yaşanan rahatsızlık ve süreçten duyulan memnuniyetsizlik şikayet oluşturur.,False
+805,sikayet,urun_hasari,3,Ürünün hemen kopması ve yanlış ürün gelmesi nedeniyle birden fazla kusur barındıran bir şikayettir.,False
+806,sikayet,kalite,3,Ürünün garanti kapsamında reddedilmesi ve çözüm bulunamaması nedeniyle maddi/süreçsel bir şikayettir.,False
+807,sikayet,hizmet_ariza,4,İnternetin çalışmaması ve müşteri hizmetlerine ulaşılamaması hizmet arızası şikayetidir.,False
+808,sorunsuz,yok,0,Tamamen olumlu ve sorunsuz bir ifadedir.,False
+809,sorunsuz,yok,0,Olumlu ve sorunsuz bir ürünü değerlendirme metnidir.,False
+810,sikayet,beden_boyut,3,Ürünün küçük gelmesi ve iade gerektirmesi beden_boyut kategorisinde şikayettir.,False
+811,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirmedir.,False
+812,sorunsuz,yok,0,"Olumlu bir fiyat-performans değerlendirmesidir, sorun yoktur.",False
+813,sikayet,urun_hasari,3,Sipariş edilen ürünün kırık gelmesi urun_hasari kategorisinde şikayettir.,False
+814,sorunsuz,yok,0,Tamamen olumlu bir ürünü övme metnidir.,False
+815,sorunsuz,yok,0,Olumlu bir müşteri memnuniyeti ifadesidir.,False
+816,karisik,kalite,0,"Ürünü genel olarak beğeniyor ancak fermuar eksikliğini eleştiriyor, bu yüzden karisik türündedir.",False
+817,sorunsuz,yok,0,"Olumlu bir ürün tanımıdır, eleştiri içermez.",False
+818,sorunsuz,yok,0,Olumlu bir değerlendirme olup 'fena değil' ifadesi bu bağlamda olumlu anlam taşımaktadır.,False
+819,sikayet,beden_boyut,3,Ürünün bileğe büyük gelmesi nedeniyle yaşanan beden uyumsuzluğu şikayettir.,False
+820,sorunsuz,yok,0,Hiçbir sorun veya olumsuzluk içermeyen tamamen olumlu bir metin olduğundan sorunsuz olarak etiketlenmiştir.,False
+821,sorunsuz,yok,0,Ürünün beklendiği gibi olduğunu belirten olumlu bir yorum olduğu için sorunsuz olarak etiketlenmiştir.,False
+822,sikayet,hizmet_ariza,3,Uygulamada siparişlerin görünmemesi ve ödeme yapılmasına rağmen sorunun çözülmemesi şikayet konusudur.,False
+823,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak içindeki cüzdanın küçük olması somut bir eleştiri olarak belirtilmiştir.,False
+824,sikayet,dolandiricilik_guvenlik,5,Para ödenmesine rağmen stok gelmeyip engellenildiği belirtildiğinden dolandırıcılık ve güvenlik şikayetidir.,False
+825,sorunsuz,yok,0,Görselle aynı geldiğini belirten memnuniyet içeren sorunsuz bir metindir.,False
+826,sikayet,odeme_fatura,3,Ödeme aşamasında tutar uyuşmazlığı yaşandığı ve bu sebeple sipariş verilemediği belirtilen bir şikayettir.,False
+827,sorunsuz,yok,0,Fiyat ve performans açısından övgü içeren sorunsuz bir ifadedir.,False
+828,sorunsuz,yok,0,Başkalarının yaşadığı koku sorununun kendisinde olmadığını ve ürünü beğendiğini belirten sorunsuz bir metindir.,False
+829,sorunsuz,yok,0,Ürüne duyulan memnuniyeti belirten olumlu bir ifadedir.,False
+830,sorunsuz,yok,0,Ürünün beğenildiği ve hediye için teşekkür edildiği olumlu bir metindir.,False
+831,sikayet,kalite,2,Zayıf övgü ve ürünün esneyip genişlemesi şeklinde belirgin bir kalite/yapı kusuru içerdiği için şikayettir.,False
+832,sorunsuz,yok,0,Ürünü çok beğendiğini belirten olumlu bir ifadedir.,False
+833,sikayet,kalite,3,Tokaların hemen dağılması ürünün kalitesiz olduğunu gösteren net bir şikayettir.,False
+834,karisik,urun_hasari,0,Ürün güzel bulunmuş ancak paketlemenin kötü olup bilekliklerin karışması somut bir eleştiri oluşturmuştur.,False
+835,sorunsuz,yok,0,Hızlı teslimat ve memnuniyet belirten sorunsuz bir metindir.,False
+836,sikayet,hizmet_ariza,3,Motor servislerinin kalitesiz işçilik yapması ve parçaların zarar görmesiyle ilgili detaylı bir hizmet şikayetidir.,False
+837,sorunsuz,yok,0,Ürünün özelliklerinin çok beğenildiğini belirten olumlu bir metindir.,False
+838,sorunsuz,yok,0,Ürünün şık ve zarif olduğunu belirten sorunsuz bir ifadedir.,False
+839,sikayet,kalite,3,Garanti kapsamındaki ayakkabının yırtılmasına rağmen talebin reddedilmesi ve süreçle ilgili şikayettir.,False
+840,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+841,karisik,kalite,0,Ürün genel olarak beğenilmiş ancak kalpli kısmın kırılması gibi somut bir eleştiri var.,False
+842,karisik,beden_boyut,0,Ürün güzel bulunmuş ancak koluna çok büyük gelmesi nedeniyle bir beden/boyut sorunu yaşanmış.,False
+843,sikayet,hizmet_ariza,4,Cihazdan gelen rahatsız edici ses ve servisin ilgisizliği nedeniyle büyük bir hizmet ve ürün arızası yaşanıyor.,False
+844,karisik,kalite,0,Ürünün çok güzel olduğu söylenmesine rağmen kalpli bilekliğin aşırı ince olması ve kırılacak gibi durması eleştirilmiş.,False
+845,sorunsuz,yok,0,"Herhangi bir olumsuzluk barındırmayan, ürünün kalitesini öven sorunsuz bir metin.",False
+846,sikayet,hizmet_ariza,3,Hemşirelerin hastalarla ilgilenmemesi ve kaba davranması yönünde hizmet ve personel şikayeti var.,False
+847,sikayet,odeme_fatura,5,"Kargonun teslim edilmemesi ve iade ücretinin yatırılmaması nedeniyle hem kargo hem de ödeme sorunu yaşanmış, hukuki yola başvurulacağı belirtilmiş.",False
+848,sorunsuz,yok,0,Üründen tamamen memnun olunduğunu belirten olumlu bir metin.,False
+849,sorunsuz,yok,0,"Olumsuzluk içermeyen, tamamen memnuniyet belirten bir metin.",False
+850,sorunsuz,yok,0,"Hiçbir kusur barındırmayan, ürünü öven sorunsuz bir yorum.",False
+851,sorunsuz,yok,0,"Ürünle ilgili herhangi bir sorun veya eleştiri içermeyen, sadece bilgi amaçlı bir soru sorulmuş.",False
+852,sorunsuz,yok,0,"Olumsuzluk barındırmayan, tam memnuniyet ifade eden bir metin.",False
+853,sikayet,kalite,2,"Ürünün fotoğraftakine benzememesi, çok büyük olması ve kıvrılması nedeniyle kalite ve uyumsuzluk şikayeti var.",False
+854,sorunsuz,yok,0,Herhangi bir sorun barındırmayan olumlu bir metin.,False
+855,sikayet,kalite,2,Ürünün aşırı kalitesiz ve çocuk gözlüğü gibi olması nedeniyle net bir memnuniyetsizlik ve kalite şikayeti var.,False
+856,sikayet,urun_hasari,3,Bilekliklerin daha takamadan direkt kopması nedeniyle ürün hasarı/kalite şikayeti bulunuyor.,False
+857,sikayet,eksik_yanlis_urun,3,Sipariş edilen ürünün eksik gelmesi nedeniyle eksik ürün şikayeti mevcut.,False
+858,sikayet,beden_boyut,1,Ürünün boyutunun küçük olması nedeniyle yaşanan beden ve boyut sorunu dile getirilmiş.,False
+859,sorunsuz,yok,0,"Fiyata göre ürünün iyi olduğu belirtilmiş, ciddi bir eleştiri veya sorun içermeyen olumlu/kabul edilebilir bir ifade.",False
+860,sorunsuz,yok,0,"Kılavuz kural 7'ye göre, ilk gelen geçici koku bir eleştiri değil bilgidir, ürün genel olarak çok beğenilmiştir.",False
+861,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+862,sikayet,odeme_fatura,5,Bakiye silinmesi ve izinsiz ücret kesilmesi nedeniyle açık bir şikayettir.,False
+863,sorunsuz,yok,0,Ürünün kalitesini öven sorunsuz bir metindir.,False
+864,sikayet,urun_hasari,3,Televizyonun sinyal vermemesi ve kronik arızası nedeniyle ürün hasarı şikayetidir.,False
+865,sikayet,hizmet_ariza,4,"Otobüsün rötar yapması, servis tarafından alınmama ve yolda bozulması gibi birden fazla hizmet aksaması vardır.",False
+866,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet belirten bir metindir.,False
+867,karisik,kalite,0,"Ürünün basit durduğu belirtilmesine rağmen fiyat performans olduğu için kabul edilmiştir, bu nedenle karışıktır.",False
+868,sorunsuz,yok,0,Ürünün kalitesini ve beğenildiğini ifade eden sorunsuz bir metindir.,False
+869,sikayet,kalite,2,Aşırı koku ve boyut küçüklüğü nedeniyle kalite ve boyut eleştirisi içeren şikayettir.,False
+870,sorunsuz,yok,0,Beğenildiğini belirten olumlu bir metindir.,False
+871,sikayet,kargo_teslimat,3,Kargonun teslim edildi görünmesine rağmen gelmemesi kargo teslimat şikayetidir.,False
+872,sorunsuz,yok,0,Plastik malzemeden bahsedilse de fiyatına göre kabul edilmiş ve teşekkür edilmiştir.,False
+873,sorunsuz,yok,0,Olumlu ve memnuniyet içeren sorunsuz bir metindir.,False
+874,sorunsuz,yok,0,Memnuniyet belirten sorunsuz bir metindir.,False
+875,sikayet,urun_hasari,4,Televizyon ekranının bozulması ve aylardır serviste çözüme ulaşmaması nedeniyle ürün hasarı şikayetidir.,False
+876,sikayet,urun_hasari,3,Süpürgenin arızalanması ve garanti sürecinde hiçbir dönüş yapılmaması ürün hasarı şikayetidir.,False
+877,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir metindir.,False
+878,sorunsuz,yok,0,Paketleme ve ürün kalitesinden memnuniyet belirten sorunsuz bir metindir.,False
+879,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir metindir.,False
+880,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metin.,False
+881,sorunsuz,yok,0,Ürünün güzel olduğunu ve sorun yaşanmadığını belirten olumlu bir metin.,False
+882,sorunsuz,yok,0,Ürünün resimdeki gibi olduğunu belirten olumlu bir metin.,False
+883,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme.,False
+884,sikayet,kargo_teslimat,3,Kargonun teslim edilmemesi ve iade sürecine girmesiyle ilgili yaşanan lojistik sorunu.,False
+885,sorunsuz,yok,0,Ürünün beğenildiğini belirten sorunsuz bir değerlendirme.,False
+886,sikayet,hizmet_ariza,3,Uçuşun rötar yapması ve personelin ilgisizliğiyle ilgili hizmet arzası.,False
+887,sorunsuz,yok,0,Ürünün fiyatına göre performansını öven sorunsuz bir yorum.,False
+888,sikayet,dolandiricilik_guvenlik,5,İzinsiz alışveriş yapılması ve para iadesi talebiyle ilgili dolandırıcılık ve güvenlik sorunu.,False
+889,sorunsuz,yok,0,Ürünün sorunsuz ulaştığını ve beğenildiğini belirten olumlu metin.,False
+890,sorunsuz,yok,0,Ürünün sağlam geldiğini ve beğenildiğini belirten olumlu metin.,False
+891,sorunsuz,yok,0,Olumlu ve sorunsuz bir değerlendirme.,False
+892,sikayet,kalite,2,Alaycı veya olumlu görünen ifadenin arkasında kolun yeşermesi gibi ciddi bir kusur bulunduğundan sikayet türündedir.,False
+893,sorunsuz,yok,0,Ürünün duruşunun güzel olduğunu belirten olumlu metin.,False
+894,sorunsuz,yok,0,Ürünün beğenildiğini ve paketlemesinin güzel olduğunu belirten olumlu metin.,False
+895,sorunsuz,yok,0,Fiyatın uygunluğunu belirten sorunsuz metin.,False
+896,sorunsuz,yok,0,Ürünün beğenildiğini belirten olumlu metin.,False
+897,sorunsuz,yok,0,Olumlu ve teşekkür içeren sorunsuz metin.,False
+898,sorunsuz,yok,0,Ürünün kalitesinin ve paketlemesinin güzel olduğunu belirten olumlu metin.,False
+899,sorunsuz,yok,0,Fiyatına göre iyi olduğunu belirten olumlu metin.,False
+900,karisik,kalite,0,Yorumcu ürünü genel olarak beğeniyor ve kabul ediyor ancak renk kalitesi hakkında somut bir eleştirisi var.,False
+901,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metin.,False
+902,sorunsuz,yok,0,Olumlu ve memnuniyet belirten bir değerlendirme.,False
+903,sorunsuz,yok,0,Ürünün kalitesinden övgüyle bahsedilen sorunsuz bir metin.,False
+904,karisik,eksik_yanlis_urun,0,Yorumcu ürünü beğendiğini belirtiyor ancak eksik veya yanlış parça gönderimine dair somut bir eleştirisi var.,False
+905,sikayet,kalite,3,"Ürünün sık arızalanması, yüksek tamir ücreti talep edilmesi ve işlevini yerine getirememesi nedeniyle ağırlıklı olumsuzluk içeren bir şikayet metni.",False
+906,sorunsuz,yok,0,Ürün kalitesinden ve kargodan memnuniyet ifade eden olumlu bir metin.,False
+907,sorunsuz,yok,0,Ürünü çok beğendiğini belirten sorunsuz bir değerlendirme.,False
+908,sikayet,kargo_teslimat,4,Kartın eline ulaşmaması ve çözümsüzlük nedeniyle yaşanan sürece dair ciddi bir şikayet metni.,False
+909,karisik,beden_boyut,0,Ürünün boyutundan hafifçe şikayet edilse de genel olarak beğenildiği ve kabul edildiği için karışık bir metin.,False
+910,sorunsuz,yok,0,Olumlu ve memnuniyet içeren bir hediye değerlendirmesi.,False
+911,sikayet,kalite,2,Bilekliğin fotoğraftakilerle alakasız olduğu belirtilerek kalite ve beklenti uyuşmazlığı yaşandığı için şikayet metni.,False
+912,sorunsuz,yok,0,Üründen ve hediyeden memnuniyet duyulduğunu belirten olumlu bir yorum.,False
+913,sorunsuz,yok,0,Ürünün kullanım alışkanlığını belirten sorunsuz bir ifade.,False
+914,sikayet,hizmet_ariza,4,Yolcu unutma ve ağır ihmal nedeniyle yaşanan ciddi bir ulaşım/hizmet şikayeti.,False
+915,sorunsuz,yok,0,Rahatlık ve kullanışlılık belirten sorunsuz bir değerlendirme.,False
+916,karisik,beden_boyut,0,Boyut sorunu olmasına rağmen ürünlerin genel olarak beğenilip kabul edildiği bir karışık metin.,False
+917,sorunsuz,yok,0,Ürünün çok iyi olduğunu belirten olumlu bir ifade.,False
+918,sikayet,hizmet_ariza,4,Numara taşıma işleminde hata alınması ve sürecin tıkanması nedeniyle yaşanan bir hizmet şikayeti.,False
+919,sorunsuz,yok,0,Görselle birebir aynı olduğunu belirten sorunsuz bir metin.,False
+920,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen olumlu bir metindir.,False
+921,karisik,kalite,0,Beklendiği gibi durmadığına dair eleştiri var ancak genel olarak memnun kalındığı belirtiliyor.,False
+922,sorunsuz,yok,0,"Olumlu ve bilgilendirici bir deneyim paylaşımıdır, sorun içermez.",False
+923,karisik,urun_hasari,0,Paketlemenin kötü olduğu eleştirisi yapılmasına rağmen ürün kaliteli ve güzel bulunduğu için kabul edilmiştir.,False
+924,sorunsuz,yok,0,Ürünün kaliteli olduğu belirtilen sorunsuz bir övgü metnidir.,False
+925,sorunsuz,yok,0,Tamamen olumlu ve memnuniyet içeren bir metindir.,False
+926,sikayet,odeme_fatura,5,Parası ödenen ürünün iade edilmemesi ve para kaybı riski nedeniyle şikayet konusudur.,False
+927,sorunsuz,yok,0,Ürünün güzel olduğunu belirten sorunsuz bir değerlendirmedir.,False
+928,sikayet,kargo_teslimat,3,Kargonun teslim edildi görünmesine rağmen ulaşmaması nedeniyle kargo sorunudur.,False
+929,sorunsuz,yok,0,Olumlu ve memnuniyet içeren sorunsuz bir metindir.,False
+930,sikayet,odeme_fatura,5,İzinsiz tarife değişimi ve faturasının ödenmek istenmemesi nedeniyle ödeme ve fatura şikayetidir.,False
+931,sorunsuz,yok,0,Geçici durumlar bilgi amaçlı verilmiş ve ürün genel olarak beğenilmiştir.,False
+932,sorunsuz,yok,0,Ürünün beğenildiği ve kargonun hızlı olduğu belirtilen sorunsuz bir metindir.,False
+933,sorunsuz,yok,0,Ürünün güzel olduğunu belirten olumlu bir metindir.,False
+934,sorunsuz,yok,0,Görseldeki gibi ve güzel geldiği belirtilen sorunsuz bir metindir.,False
+935,sikayet,kalite,3,"Koltuğun mekanik sorunları, sünger çökmeleri ve yetersiz servis hizmeti nedeniyle ciddi bir ürün kalite şikayetidir.",False
+936,sikayet,odeme_fatura,3,Ürünün lekeli gelmesi ve iade ücretinin ödenmemesi nedeniyle ödeme ve finans şikayetidir.,False
+937,karisik,beden_boyut,0,Boyutun büyük olması eleştirilmiş ancak ürün başkasına hediye edilerek kabul edilmiştir.,False
+938,sikayet,hizmet_ariza,3,İnternet bağlantısının sürekli kopması nedeniyle yaşanan hizmet arızası şikayetidir.,False
+939,sorunsuz,yok,0,Ürünün çok beğenildiği ve fiyat performans olduğu belirtilen sorunsuz bir metindir.,False
+940,sorunsuz,yok,0,Alaycı veya olumsuz anlam içermeyen övgü dolu bir metin olduğu için sorunsuz.,False
+941,sikayet,eksik_yanlis_urun,3,Sipariş edilenden farklı ve lekeli ürünler gönderildiği için şikayet.,False
+942,sikayet,hizmet_ariza,2,Güvenlik görevlisinin üslubu ve tavrından duyulan rahatsızlık dile getirildiği için şikayet.,False
+943,karisik,kalite,0,Ürünün bir kısmı beğenilmiş ancak bir kısmı beğenilmediği için somut eleştiri içeren karisik.,False
+944,sorunsuz,yok,0,Olumlu bir değerlendirme olduğu için sorunsuz.,False
+945,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak bedeni bol geldiği için somut bir eleştiri içeren karisik.,False
+946,sikayet,hizmet_ariza,3,Vaat edilen hediye çekinin verilmemesi ve süreçle ilgili sürekli geçiştirilme yaşandığı için şikayet.,False
+947,sorunsuz,yok,0,Olumlu ve sorun içermeyen bir değerlendirme olduğu için sorunsuz.,False
+948,sikayet,urun_hasari,3,Üründe gıcırdama sorunu olması ve mağazanın geri dönüş yapmaması nedeniyle şikayet.,False
+949,karisik,kalite,0,Çok sağlam olmadığı eleştirisi yapılmış ancak işe yaradığı belirtilerek kabul edildiği için karisik.,False
+950,sikayet,odeme_fatura,5,Önceden bilgilendirme yapılmadan icra tebligatı gönderilmesi ve borcun yapılandırılmaması nedeniyle şikayet.,False
+951,sorunsuz,yok,0,Ürünün hoş olduğu belirtilerek olumlu görüş bildirildiği için sorunsuz.,False
+952,sikayet,odeme_fatura,5,Kampanya taksitinin yansımaması ve tek çekim yüksek tutar oluşması nedeniyle şikayet.,False
+953,sorunsuz,yok,0,Ürünün güzel ve sağlam geldiği belirtildiği için sorunsuz.,False
+954,sikayet,kargo_teslimat,2,Kargonun 2 gündür merkezde takılı kalması ve teslim edilmemesi nedeniyle şikayet.,False
+955,sorunsuz,yok,0,Üründen çok memnun kalındığı belirtildiği için sorunsuz.,False
+956,sorunsuz,yok,0,"Kargonun hızlı ve eksiksiz geldiği, ayrıca hediye gönderildiği için sorunsuz.",False
+957,sikayet,hizmet_ariza,4,POS cihazının çalışmaması ve müşteri hizmetlerine ulaşılamaması nedeniyle şikayet.,False
+958,sikayet,odeme_fatura,3,EFT işleminde isim hatası yapılması ve bankanın yardımcı olmaması nedeniyle şikayet.,False
+959,sorunsuz,yok,0,Ürünün beklentiden iyi ve görselle aynı olduğu belirtildiği için sorunsuz.,False
+960,sikayet,urun_hasari,3,Metin ürünün kusurlu gelmesi ve iade sürecinin tıkanması nedeniyle ağır şikayet içermektedir.,False
+961,sorunsuz,yok,0,Ürünün kalitesinden övgüyle bahsettiği için sorunsuz türündedir.,False
+962,sorunsuz,yok,0,Ürünün kullanışlı olduğu ve beğenildiği belirtildiği için sorunsuzdur.,False
+963,sikayet,dolandiricilik_guvenlik,5,Sahte destek hattı tarafından dolandırılma ve para kaybı söz konusudur.,False
+964,sikayet,odeme_fatura,5,Kredi kartı aidatının haksız kesildiği ve yasal yollara başvurulacağı belirtilmiştir.,False
+965,sorunsuz,yok,0,"Tahriş etmediği bilgisi verilerek memnuniyet ifade edilmiştir, kılavuz kural 7'ye uygundur.",False
+966,sorunsuz,yok,0,Ürün için olumlu teşekkür ve övgü içermektedir.,False
+967,sorunsuz,yok,0,Kargonun hızlı gelmesi ve ürünün kullanışlı olması övülmüştür.,False
+968,sorunsuz,yok,0,"Ürünün güzel olduğu belirtilmiştir, sorun içermez.",False
+969,sikayet,kargo_teslimat,3,Kargonun adrese teslim edilmemesi ve çalışanın sorumluluk bilmemesi şikayet konusudur.,False
+970,sikayet,odeme_fatura,5,Havale ile yapılan ödemenin siparişe yansımaması ve muhatap bulunamaması para kaybı riski taşır.,False
+971,sorunsuz,yok,0,Paketleme ve ürün kalitesi övülmüştür.,False
+972,sorunsuz,yok,0,"Kumaş kalitesi beğenilmiştir, olumlu metindir.",False
+973,sikayet,kalite,2,Ürünün küçük ve dandik olduğu ifade edilerek kalite eleştirisi yapılmıştır.,False
+974,sorunsuz,yok,0,Boyutun ve görünümün istenilen ölçüde olduğu belirtilmiştir.,False
+975,sikayet,urun_hasari,3,Kalitenin sıfır olduğu ve ürünün çizik geldiği belirtilmiştir.,False
+976,sikayet,beden_boyut,1,"Boyutun biraz küçük geldiği ifade edilmiştir, küçük bir rahatsızlıktır.",False
+977,sorunsuz,yok,0,Kızının çok beğendiği ifade edilen olumlu bir yorumdur.,False
+978,sorunsuz,yok,0,Ürünün zarif duruşu övülmüştür.,False
+979,sorunsuz,yok,0,Ürünün güzel olduğu ve beğenildiği belirtilmiştir.,False
+980,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+981,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+982,sikayet,kalite,2,Ürünün kalitesiz olduğu belirtilerek somut bir eleştiri yapılmış.,False
+983,karisik,kalite,0,Ürün genel olarak beğenilmiş ancak kulakların sert olması konusunda somut bir eleştiri var.,False
+984,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+985,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+986,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+987,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+988,sikayet,odeme_fatura,5,Beklenmeyen yüksek fatura ve tarife değişikliği nedeniyle maddi mağduriyet yaşanmış.,False
+989,sikayet,hizmet_ariza,5,Ehliyet sınavı sistemi ve ek masraflar nedeniyle yaşanan mağduriyet ve şikayetler anlatılmış.,False
+990,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+991,sikayet,eksik_yanlis_urun,3,Ürünlerin eksik gönderildiği belirtilmiş ve talep iletilmiş.,False
+992,sikayet,musteri_hizmetleri,4,Müşteri hizmetlerine ulaşılamadığı ve süreçlerin tıkanıp mağduriyet yaratıldığı belirtilmiş.,False
+993,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak boyutunun küçük olması eleştirilmiş.,False
+994,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+995,sikayet,kalite,3,Ürünün kısa sürede kararması nedeniyle kalite sorunu bildirilmiş.,False
+996,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+997,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+998,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+999,sorunsuz,yok,0,"Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok, olumlu bir değerlendirme.",False
+1000,sikayet,kalite,3,Ayakkabının tabanının erimesi ve soyulması ürün kalitesiyle ilgili ciddi bir kusur oluşturduğu için şikayet türündedir.,False
+1001,sorunsuz,yok,0,"Ürünün kullanışlı ve sağlam olduğu belirtilmiş, sadece renk tercihi dile getirilmiş olup olumlu bir metindir.",False
+1002,sorunsuz,yok,0,Ürün için tavsiye ve güzel paketleme vurgusu yapıldığından sorunsuz metindir.,False
+1003,sorunsuz,yok,0,Ürünün çok beğenildiği ifade edilmiş olup olumlu bir metindir.,False
+1004,sikayet,urun_hasari,3,Ürünün çizik ve kelepçesinin bozuk gelmesi ürün hasarı kategorisinde şikayet oluşturur.,False
+1005,sikayet,kalite,2,"Ürünün görsele uymaması, tüylenmiş olması ve küçük gelmesi kalite ve beden/boyut sorunları içeren şikayettir.",False
+1006,sikayet,hizmet_ariza,3,Hesabın blokeli olması ve hizmet alınamaması durumu hizmet arızası ve operasyonel bir şikayettir.,False
+1007,sikayet,odeme_fatura,5,Kredi kartından izinsiz aidat kesilmesi ve yasal yollara başvurulacak olması finansal odeme_fatura kategorisinde şikayettir.,False
+1008,sorunsuz,yok,0,Ürün hakkında olumlu ve nötr bir beğeni ifadesi yer almaktadır.,False
+1009,sikayet,odeme_fatura,5,Bilgi ve onay dışı fatura yansıtılması para kaybı riski taşıyan odeme_fatura şikayetidir.,False
+1010,sorunsuz,yok,0,Ürünün sağlam olduğu ve memnuniyet yarattığı belirtilmiştir.,False
+1011,sorunsuz,yok,0,Ürünün mükemmel ve kaliteli olduğu yönünde tam övgü içeren olumlu metindir.,False
+1012,sorunsuz,yok,0,Ürünün çok güzel olduğu ve resimdeki gibi geldiği belirtilmiştir.,False
+1013,sorunsuz,yok,0,Gözlüklerin güzel ve kargonun hızlı olduğu belirtilmiştir.,False
+1014,sorunsuz,yok,0,Uygun fiyatlı olduğu ve stoklandığı belirtilen sorunsuz bir metindir.,False
+1015,sikayet,hizmet_ariza,3,Satın alınan dijital hizmetlerin gelmemesi ve para ödenmiş olması hizmet_ariza şikayetidir.,False
+1016,sorunsuz,yok,0,Ürünün sevimli ve rahat olduğu ifade edilmiştir.,False
+1017,sorunsuz,yok,0,"Paketleme, teslimat ve ürün kalitesinden duyulan memnuniyet belirtilmiştir.",False
+1018,sorunsuz,yok,0,Ürünün güzel ve kargonun hızlı geldiği ifade edilmiştir.,False
+1019,sikayet,kargo_teslimat,3,Kargonun günlerdir teslim edilmemesi kargo_teslimat kategorisinde şikayet konusudur.,False
+1020,sorunsuz,yok,0,Hiçbir sorun veya eleştiri içermeyen tamamen olumlu bir metindir.,False
+1021,sorunsuz,yok,0,"Ürün hakkında olumlu ifadeler ve övgüler içermektedir, sorunsuz bir metindir.",False
+1022,sikayet,eksik_yanlis_urun,3,Ürünün eksik gelmesi ve ücret iadesi yapılmaması nedeniyle şikayet bildirilmiştir.,False
+1023,sorunsuz,yok,0,Üründen memnuniyet bildiren ve olumlu değerlendirme içeren sorunsuz bir metindir.,False
+1024,sorunsuz,yok,0,Olumlu ve memnuniyet belirten sorunsuz bir metindir.,False
+1025,karisik,beden_boyut,0,Ürün genel olarak beğenilmiş ancak anneye küçük geldiği belirtilerek beden sorunu ile karisik hale gelmiştir.,False
+1026,sorunsuz,yok,0,Ürün övülmüş ve tavsiye edilmiş olup hiçbir olumsuzluk içermemektedir.,False
+1027,karisik,beden_boyut,0,"Elbisenin genel olarak güzel olduğu belirtilmiş, hafif bol gelmesi ise ufak bir detay olarak kabul edilmiştir.",False
+1028,sorunsuz,yok,0,"Olumlu ve kısa bir ürün değerlendirmesidir, sorunsuzdur.",False
+1029,sorunsuz,yok,0,Ürünün işlevselliği ve fiyatı övülmüş olup olumsuzluk içermez.,False
+1030,sikayet,hizmet_ariza,4,Yetkili servisin klimayı 1 aydır almaması ve ilgilenmemesi üzerine yazılmış bir hizmet şikayetidir.,False
+1031,sikayet,odeme_fatura,3,Yurtdışından gelen ödemenin hesaba yansıtılmaması ve iade edilmemesi nedeniyle finansal şikayet bildirilmiştir.,False
+1032,sorunsuz,yok,0,Hediye olarak alınan üründen memnuniyet ifade eden sorunsuz bir metindir.,False
+1033,sikayet,hizmet_ariza,5,Taahhüt edilen sınırsız internetin eksik düşmesi ve Tüketici Hakem Heyeti'ne başvurulacağı belirtilen ciddi bir şikayettir.,False
+1034,sorunsuz,yok,0,Ürünü çok beğendiğini belirten olumlu ve sorunsuz bir metindir.,False
+1035,sorunsuz,yok,0,"Ürünü çok sevmeyi ifade eden olumlu bir metindir, sorun içermez.",False

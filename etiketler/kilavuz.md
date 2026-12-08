@@ -1,4 +1,6 @@
-# Etiketleme kılavuzu (v2.1)
+# Etiketleme kılavuzu (v2.2)
+
+**v2.2 değişiklikleri (LLM regresyon testi sonrası):** karisik tanımına 'olumlu ifade yoksa sikayet' cümlesi eklendi.
 
 **v2.1 değişiklikleri (altın set kontrolü sonrası):** Sınır durumlara kural 7 (bilgi ile eleştiri) ve kural 8 (zayıf övgü) eklendi.
 
@@ -9,7 +11,7 @@
 | Sınıf | Tanım | Örnekler |
 |---|---|---|
 | sorunsuz | Hiçbir sorun, eleştiri ya da memnuniyetsizlik yok. Olumlu ve nötr metinler. | "Çok güzel kullanışlı", "görsel ile birebir aynı", "Rengi kolay kolay atmıyor" |
-| karisik | Yorumcu ürünü genel olarak beğeniyor ya da kabul ediyor, ama somut bir eleştiri var. Eleştiri önemsizleştirilmiş olsa bile ("ama olsun", "ama işe yarar") karisik. | "biraz küçük ama güzel", "Çok sağlam değil ama işe yarar" |
+| karisik | Yorumcu ürünü genel olarak beğeniyor ya da kabul ediyor, ama somut bir eleştiri var. **Hiçbir olumlu ya da kabul edici ifade yoksa, eleştiri ne kadar küçük olursa olsun → sikayet** (örn. "Esnemesi az" → sikayet). Eleştiri önemsizleştirilmiş olsa bile ("ama olsun", "ama işe yarar") karisik. | "biraz küçük ama güzel", "Çok sağlam değil ama işe yarar" |
 | sikayet | Ağırlıklı olarak olumsuz. Sorun, hasar, eksiklik, memnuniyetsizlik ya da talep var. | "Bileklik kopuk geldi", "hiç güzel değil", "Paramı iade etmiyorlar" |
 | belirsiz | Anlamlı içerik yok. Nadir kullanılır. | "Merhaba Turkcell,", "+" |
 
