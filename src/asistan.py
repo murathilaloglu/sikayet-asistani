@@ -43,13 +43,37 @@ ALAN = {
     "diger": "diger", "yok": "yok",
 }
 
+# Kılavuz v2.2, aciliyet 5: "para kaybı, güvenlik, sağlık ya da hukuki yol".
+# Davranışsal testlerde Qwen'in hukuki tehdidi aciliyete yansıtmadığı görüldü
+# (kategori → aciliyet kısayolu). Bu yüzden kural koda yazıldı.
+HUKUKI = ["hakem heyeti", "avukat", "dava aç", "mahkeme", "savcılık", "suç duyurusu",
+          "yasal yol", "hukuki yol", "yasal haklarım"]
+TIRMANDIRMA = ["gerekli yerlere", "cimer", "bakanlığa", "ticaret bakanlığı", "tüketici hakları"]
+
+
+def turkce_kucuk(metin):
+    """Türkçeye uygun küçük harf: I → ı, İ → i (Python'un lower() bunu yanlış yapar)."""
+    return metin.replace("I", "ı").replace("İ", "i").lower()
+
+
+def kurala_gore_aciliyet(yorum, aciliyet):
+    """Hukuki yol → en az 5, resmi mercilere taşıma tehdidi → en az 4."""
+    metin = turkce_kucuk(yorum)
+    if any(k in metin for k in HUKUKI):
+        return 5
+    if any(k in metin for k in TIRMANDIRMA):
+        return max(aciliyet, 4)
+    return aciliyet
+
 
 class Asistan:
-    def __init__(self, cihaz="cuda", bit16=False):
+    def __init__(self, cihaz="cuda", bit16=False, kurallar=True):
         """bit16=False (önerilen): Qwen 4 bitte, LoRA ayrı. Test edildi, regresyon %100.
         bit16=True: Qwen 16 bitte, LoRA birleştirilmiş. RTX 4050 (6 GB) üzerinde toplu
-        işte bellek taştı (15,3 dk, 4 bitte 2,1 dk); kategori/aciliyet uyumu %96."""
+        işte bellek taştı (15,3 dk, 4 bitte 2,1 dk); kategori/aciliyet uyumu %96.
+        kurallar=True: hukuki tehdit ve tırmandırma ifadelerinde aciliyeti kuralla yükseltir."""
         self.cihaz = cihaz
+        self.kurallar = kurallar
 
         # BERTurk: tür sınıflandırıcı
         self.b_tok = AutoTokenizer.from_pretrained(BERT_YOLU)
@@ -152,6 +176,8 @@ class Asistan:
             hamlar = self._detaylar([yorumlar[i] for i in idx], [turler[i] for i in idx])
             for i, ham in zip(idx, hamlar):
                 sonuclar[i] = self._temizle(turler[i], ham)
+                if self.kurallar and turler[i] == "sikayet":
+                    sonuclar[i]["aciliyet"] = kurala_gore_aciliyet(yorumlar[i], sonuclar[i]["aciliyet"])
 
         return sonuclar
 
