@@ -10,10 +10,39 @@ from src.asistan import Asistan
 
 st.set_page_config(page_title="Şikayet Asistanı", layout="centered")
 
+# Metrik kutularındaki değerler varsayılan boyutta uzun kategori adlarını kesiyor.
+st.markdown(
+    "<style>[data-testid='stMetricValue'] {font-size: 1.7rem;}</style>",
+    unsafe_allow_html=True,
+)
+
 TUR_ETIKET = {
     "sorunsuz": ("Sorunsuz", "green"),
     "karisik": ("Karışık", "orange"),
     "sikayet": ("Şikayet", "red"),
+}
+KATEGORI_AD = {
+    "urun_hasari": "Ürün hasarı",
+    "kalite": "Kalite",
+    "beden_boyut": "Beden / boyut",
+    "eksik_yanlis_urun": "Eksik / yanlış ürün",
+    "kargo_teslimat": "Kargo / teslimat",
+    "odeme_fatura": "Ödeme / fatura",
+    "hizmet_ariza": "Hizmet / arıza",
+    "musteri_hizmetleri": "Müşteri hizmetleri",
+    "dolandiricilik_guvenlik": "Dolandırıcılık",
+    "diger": "Diğer",
+    "yok": "—",
+}
+ALAN_AD = {
+    "urun": "Ürün",
+    "lojistik": "Lojistik",
+    "finans": "Finans",
+    "hizmet": "Hizmet",
+    "musteri_iliskileri": "Müşteri ilişkileri",
+    "guvenlik": "Güvenlik",
+    "diger": "Diğer",
+    "yok": "—",
 }
 ACILIYET_ACIKLAMA = {
     1: "Küçük rahatsızlık, ürün kullanılabiliyor",
@@ -50,9 +79,9 @@ with tek:
         st.markdown(f"### :{renk}[{ad}]")
 
         c1, c2, c3 = st.columns(3)
-        c1.metric("Kategori", s["kategori"])
-        c2.metric("Alan", s["alan"])
-        c3.metric("Aciliyet", s["aciliyet"] if s["aciliyet"] else "—")
+        c1.metric("Kategori", KATEGORI_AD.get(s["kategori"], s["kategori"]))
+        c2.metric("Alan", ALAN_AD.get(s["alan"], s["alan"]))
+        c3.metric("Aciliyet", f"{s['aciliyet']} / 5" if s["aciliyet"] else "—")
 
         if s["aciliyet"]:
             st.caption(f"Aciliyet {s['aciliyet']}: {ACILIYET_ACIKLAMA[s['aciliyet']]}")
@@ -73,15 +102,32 @@ with toplu:
                 cikti = pd.concat([df.reset_index(drop=True), tahmin.add_prefix("tahmin_")], axis=1)
 
                 st.subheader("Tür dağılımı")
-                st.bar_chart(cikti["tahmin_tur"].value_counts())
+                dagilim = cikti["tahmin_tur"].map(lambda t: TUR_ETIKET[t][0]).value_counts()
+                st.bar_chart(dagilim, horizontal=True, x_label="", y_label="Yorum sayısı")
 
                 sikayetler = cikti[cikti["tahmin_tur"] == "sikayet"]
                 if len(sikayetler):
                     st.subheader("En acil şikayetler")
-                    st.dataframe(sikayetler.sort_values("tahmin_aciliyet", ascending=False).head(20))
+                    acil = sikayetler.sort_values("tahmin_aciliyet", ascending=False).head(20)
+                    tablo = pd.DataFrame({
+                        "Aciliyet": acil["tahmin_aciliyet"],
+                        "Kategori": acil["tahmin_kategori"].map(lambda k: KATEGORI_AD.get(k, k)),
+                        "Alan": acil["tahmin_alan"].map(lambda a: ALAN_AD.get(a, a)),
+                        "Yorum": acil["Text"],
+                    })
+                    st.dataframe(
+                        tablo,
+                        hide_index=True,
+                        column_config={
+                            "Aciliyet": st.column_config.ProgressColumn(
+                                "Aciliyet", min_value=0, max_value=5, format="%d"
+                            ),
+                            "Yorum": st.column_config.TextColumn("Yorum", width="large"),
+                        },
+                    )
 
                 st.subheader("Tüm sonuçlar")
-                st.dataframe(cikti)
+                st.dataframe(cikti, hide_index=True)
                 st.download_button(
                     "Sonuçları indir (CSV)",
                     cikti.to_csv(index=False).encode("utf-8-sig"),
