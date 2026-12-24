@@ -3,3 +3,4 @@ data/
 .env
 models/
 __pycache__/
+results/llm_etiket_v22_train_*.csv
