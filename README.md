@@ -116,10 +116,13 @@ streamlit run app.py
 
 Tek yorum analizi ve CSV dosyasıyla toplu analiz (tür dağılımı, en acil şikayetler, sonuçları indirme).
 
+Denemek için depodaki `ornek_yorumlar.csv` dosyasını **CSV dosyası** sekmesine yükleyebilirsiniz. Dosyada bu proje için yazılmış 20 sentetik yorum vardır (gerçek kişilere ait değildir); sorunsuz, karışık ve farklı kategori ve aciliyetlerdeki şikayetleri kapsar.
+
 ## Klasör yapısı
 
 ```
 ├── app.py                     Streamlit arayüzü
+├── ornek_yorumlar.csv         Arayüzü denemek için 20 sentetik yorum
 ├── src/
 │   ├── asistan.py             Hibrit B (BERTurk + Qwen-LoRA + kurallar)
 │   └── llm.py                 Gemini çağrısı (yapılandırılmış çıktı, yeniden deneme)
