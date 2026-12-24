@@ -105,7 +105,7 @@ Uzunluk kuralı 0,763 · Naive Bayes 0,849 · KNN 0,810 · karar ağacı 0,836 �
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # Windows
-pip install -r requirements.txt
+pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu132
 ```
 
 **Arayüz (Streamlit):**
